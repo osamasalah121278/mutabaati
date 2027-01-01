@@ -25,5 +25,17 @@ for path in('schedule?country=TR&','schedule?country=US&','schedule/web?'):
             at=int(D.datetime.fromisoformat(s['airstamp']).timestamp())
             if at>=t0:sched.append(['z%d'%w['id'],at,s['number'],f"موسم {s['season']} حلقة {s['number']}"])
         time.sleep(.6)
+G='idMal format episodes popularity genres title{romaji english} startDate{day} coverImage{extraLarge}'
+months=[];n0=D.datetime.now(KSA).date().replace(day=1)
+for d in(n0,(n0+D.timedelta(days=32)).replace(day=1)):
+    f=d.year*100+d.month;items=[];p=1
+    while p<6:
+        time.sleep(2.2);q=AL('query($a:FuzzyDateInt,$b:FuzzyDateInt,$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage} media(type:ANIME,isAdult:false,format_not:MUSIC,startDate_greater:$a,startDate_lesser:$b,sort:POPULARITY_DESC){'+G+'}}}',dict(a=f*100,b=f*100+32,p=p))
+        for m in q['media']:
+            if not m['idMal'] or not m['startDate']['day'] or 'Hentai' in m['genres']:continue
+            t=m['title'];items.append(dict(id=m['idMal'],name=t['english'] or t['romaji'],alt=t['romaji'] if t['english'] else '',date=f"{d.year}-{d.month:02}-{m['startDate']['day']:02}",eps=m['episodes'],members=m['popularity'],genres=m['genres'],type={'MOVIE':'Movie','SPECIAL':'Special','OVA':'OVA','ONA':'ONA'}.get(m['format'],'TV'),poster=m['coverImage']['extraLarge']))
+        if not q['pageInfo']['hasNextPage']:break
+        p+=1
+    if items:months.append(dict(month=f"{d.year}-{d.month:02}",items=items))
 assert len(sched)>50
-json.dump(dict(v=2,at=int(now*1000),sched=sorted(sched,key=lambda s:s[1])),open('data.json','w'),ensure_ascii=False,separators=(',',':'));print(len(sched))
+json.dump(dict(v=2,at=int(now*1000),months=months,sched=sorted(sched,key=lambda s:s[1])),open('data.json','w'),ensure_ascii=False,separators=(',',':'));print(len(sched))
