@@ -1,8 +1,11 @@
 name: probe
 on: {push: {paths: [.github/workflows/probe.yml]}}
+permissions: {contents: write}
 jobs:
   p:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in "anime/21" "top/anime?filter=bypopularity&page=3" "seasons/now?page=1" "seasons/2027/winter?page=1"; do echo "$u"; curl -s -m 40 -w ' HTTP %{http_code}\n' "https://api.jikan.moe/v4/$u" | tail -c 130; sleep 1; done
+          mkdir /tmp/d && cd /tmp/d
+          for u in "https://api.jikan.moe/v4/anime/21" "https://api.jikan.moe/v4/top/anime?filter=bypopularity&page=3" "https://api.jikan.moe/v4/seasons/2027/winter?page=1" "https://api.tvmaze.com/shows/1"; do echo "$u" >> out.txt; curl -s -m 40 -w ' HTTP %{http_code}\n' "$u" 2>&1 | tail -c 160 >> out.txt; sleep 1; done
+          git init -qb probe && git add . && git -c user.name=x -c user.email=x@users.noreply.github.com commit -qm p && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe
