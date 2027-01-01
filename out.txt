@@ -1,0 +1,8 @@
+https://api.jikan.moe/v4/anime/21
+ HTTP 000
+https://api.jikan.moe/v4/top/anime?filter=bypopularity&page=3
+ HTTP 000
+https://api.jikan.moe/v4/seasons/2027/winter?page=1
+ HTTP 000
+https://api.tvmaze.com/shows/1
+nks":{"self":{"href":"https://api.tvmaze.com/shows/1"},"previousepisode":{"href":"https://api.tvmaze.com/episodes/185054","name":"The Enemy Within"}}} HTTP 200
