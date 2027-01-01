@@ -37,5 +37,14 @@ for d in(n0,(n0+D.timedelta(days=32)).replace(day=1)):
         if not q['pageInfo']['hasNextPage']:break
         p+=1
     if items:months.append(dict(month=f"{d.year}-{d.month:02}",items=items))
+# posters for hand-listed titles whose first day falls in another month on AniList
+for c in json.load(open('months.json')):
+    auto=next((m for m in months if m['month']==c['month']),None)
+    if not auto:continue
+    have={x['id'] for x in auto['items']};miss=[x['id'] for x in c['items'] if x['id'] not in have]
+    for i in range(0,len(miss),50):
+        time.sleep(2.2)
+        for m in AL('query($i:[Int]){Page(perPage:50){media(idMal_in:$i,type:ANIME){idMal coverImage{extraLarge}}}}',dict(i=miss[i:i+50]))['media']:
+            x=next(x for x in c['items'] if x['id']==m['idMal']);auto['items'].append({**x,'poster':m['coverImage']['extraLarge']})
 assert len(sched)>50
 json.dump(dict(v=2,at=int(now*1000),months=months,sched=sorted(sched,key=lambda s:s[1])),open('data.json','w'),ensure_ascii=False,separators=(',',':'));print(len(sched))
