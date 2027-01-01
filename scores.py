@@ -26,10 +26,22 @@ try:
             page+=1
         log.append(f'{k} {u[len(B):]}')
 except Exception as e:log.append(repr(e))
+# IMDb rating and number of votes for the series listed in from-claude.js, from IMDb's own non-commercial daily dataset
+im=old.get('i',{});imday=old.get('iday',0);want=set(re.findall(r'"imdb": ?"(tt\d+)"',open('from-claude.js',encoding='utf-8').read()))
+if want and(imday!=day or want-set(im)):
+    try:
+        import gzip
+        with U.urlopen(U.Request('https://datasets.imdbws.com/title.ratings.tsv.gz',headers={'User-Agent':UA}),timeout=90) as f:
+            new={}
+            for l in gzip.open(f,'rt'):
+                t,a,b=l.rstrip().split('\t')
+                if t in want:new[t]=[float(a),int(b)]
+        im=new;imday=day;log.append(f'{len(im)} imdb')
+    except Exception as e:log.append('imdb '+repr(e))
 # how much each title of this season grew lately
 for i in seen:
     H=hist.setdefault(i,[])
     if s[i][1] and(not H or H[-1][0]!=day):H.append([day,s[i][1]])
 hist={i:[x for x in H if x[0]>=day-7] for i,H in hist.items()};hist={i:H for i,H in hist.items() if H}
 g={i:[s[i][1]-H[0][1],day-H[0][0]] for i,H in hist.items() if day>H[0][0] and s[i][1]>H[0][1]}
-json.dump(dict(g=g,hist=hist,at=int(time.time()*1000),page=page%100,log=log[-45:],s=s),open('scores.json','w'),separators=(',',':'));print(len(s),*log[:8],sep='\n')
+json.dump(dict(i=im,iday=imday,g=g,hist=hist,at=int(time.time()*1000),page=page%100,log=log[-45:],s=s),open('scores.json','w'),separators=(',',':'));print(len(s),*log[:8],sep='\n')

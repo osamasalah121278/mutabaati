@@ -2,7 +2,7 @@ name: تحديث جدول الحلقات
 on:
   schedule: [{cron: "17 */2 * * *"}]
   workflow_dispatch:
-  push: {branches: [main], paths: [snapshot.py, scores.py, months.json, .github/workflows/data.yml]}
+  push: {branches: [main], paths: [snapshot.py, scores.py, months.json, from-claude.js, .github/workflows/data.yml]}
 permissions: {contents: write}
 concurrency: data
 jobs:
