@@ -2,17 +2,18 @@ name: تحديث جدول الحلقات
 on:
   schedule: [{cron: "17 */2 * * *"}]
   workflow_dispatch:
-  push: {branches: [main], paths: [snapshot.py, months.json, .github/workflows/data.yml]}
+  push: {branches: [main], paths: [snapshot.py, scores.py, months.json, .github/workflows/data.yml]}
 permissions: {contents: write}
 concurrency: data
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scores.py
       - run: python3 snapshot.py
       - run: |
           git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          mkdir /tmp/d && cp data.json /tmp/d/ && cd /tmp/d && git init -qb data && git add . && git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Update data"
+          mkdir /tmp/d && cp data.json scores.json /tmp/d/ && cd /tmp/d && git init -qb data && git add . && git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Update data"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data
