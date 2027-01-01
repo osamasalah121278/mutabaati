@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>متابعاتي</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="theme-color" content="#0b0708"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="متابعاتي"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0708;--up:#181012;--up2:#221719;--line:#3b2a2e;--ink:#f7f0e7;--dim:#b9aaa2;--gold:#e0bf7f;--wine:#9c1638;--ok:#3f9d6b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:700;margin:0;line-height:1.25}
+button,input,select,textarea{font:inherit;color:inherit;min-height:44px;border-radius:8px}
+input,select,textarea{background:#0e090a;border:1px solid #6a5054;padding:8px 12px;width:100%}
+button,.btn{cursor:pointer;border:1px solid #57424699;background:var(--up2);padding:8px 16px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:8px}
+button:hover,.btn:hover{border-color:var(--gold)}.pri{background:var(--gold);color:#1b1108;border-color:var(--gold);font-weight:600}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}a{color:var(--gold)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.in{max-width:1360px;margin:auto;padding-inline:max(16px,3.2vw)}
+header{position:sticky;top:0;z-index:6;background:#0b0708f5;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-block:10px}
+h1{font-size:31px;color:var(--gold)}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}nav button{background:none;border:0;color:var(--dim);padding:8px 13px;white-space:nowrap;border-radius:0;flex:none}
+nav [aria-current=page]{color:var(--gold);box-shadow:inset 0 -2px var(--gold);font-weight:600}
+#q{flex:1 1 150px;max-width:280px;margin-inline-start:auto}
+#sy h2{font-size:32px;margin-bottom:8px}#sy ol{padding-inline-start:22px;margin:10px 0 16px}#sy li{margin-bottom:8px}#qr{background:#fff;padding:12px;border-radius:10px;width:232px}#qr svg{display:block;width:100%;height:auto}
+@media(max-width:900px){header{position:static}#syn{margin-inline-start:auto}nav{order:3;flex-basis:100%}#q{order:4;max-width:none;flex-basis:100%}}
+#hero{position:relative;overflow:hidden;isolation:isolate;background:#2a0d15}
+#hero .back{position:absolute;inset:-50px;z-index:-1;background-size:cover;background-position:center 25%;filter:blur(34px) brightness(.5) saturate(1.15)}
+#hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--bg),#0b070866 50%,#0b070844)}
+#hero .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:end;padding-block:44px 40px}
+#hero h2{font-size:clamp(30px,5vw,54px)}#hero .en{font-size:18px;color:var(--dim);display:block}#hero p{max-width:60ch;margin:12px 0 18px;font-size:17px}.kick{color:var(--gold);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:640px){#hero .in{grid-template-columns:130px minmax(0,1fr);align-items:start;padding-block:22px}#hero h2{font-size:25px}#hero p{grid-column:1/-1;font-size:15px;margin:8px 0}#hero .en{font-size:14px}}
+.p{position:relative;display:block;aspect-ratio:2/3;overflow:hidden;border-radius:10px;background:var(--up2);text-align:right;box-shadow:0 0 0 1px #ffffff14}
+.wide .p{aspect-ratio:16/9}
+.p img,.p svg{width:100%;height:100%;object-fit:cover;display:block}.p img{position:absolute;inset:0;transition:transform .35s}
+.o:hover .p{box-shadow:0 0 0 2px var(--gold)}.o:hover img{transform:scale(1.04)}
+.p b{position:absolute;inset:auto 0 0;padding:72px 13px 12px;background:linear-gradient(#0000,#000c 50%,#000f);font:700 18px/1.35 "El Messiri","IBM Plex Sans Arabic",Tahoma,sans-serif;color:#fff}
+.p b i{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:400 13px/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:#e4d9cf;margin-top:2px}
+.tag{position:absolute;top:9px;inset-inline-start:9px;background:#000c;color:#fff;font-size:13px;padding:1px 10px;border-radius:5px;z-index:1}.tag.g{background:var(--gold);color:#1b1108;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(222px,1fr));gap:28px 20px}.grid.wide{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{display:flex;flex-direction:column;gap:9px}.o{padding:0;border:0;background:none;display:block;width:100%;min-height:0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tri button{flex-direction:column;gap:0;border:0;border-radius:0;background:var(--up);padding:7px 2px;font-size:13px;line-height:1.35;color:var(--dim)}.tri button+button{border-inline-start:1px solid var(--line)}
+.tri svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.tri button:hover{background:var(--up2);color:var(--ink)}
+.tri [aria-pressed=true]{color:#fff;font-weight:600}.tri .y[aria-pressed=true]{background:#23724b}.tri .n[aria-pressed=true]{background:var(--wine)}.tri .w[aria-pressed=true]{background:var(--gold);color:#1b1108}
+.card p{margin:0;font-size:14px;color:var(--dim)}.card .d{color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.6}
+.prog{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;text-align:center;font-size:14px}.prog button{padding:0;font-size:22px}.prog b{display:block;font-size:16px}
+.meter{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.meter i{display:block;height:100%;background:var(--gold)}
+section{padding-top:34px}.h{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}.h h3{font-size:29px}.h small{color:var(--dim);font-size:15px}.h button{margin-inline-start:auto;background:none;border:0;color:var(--gold);padding:4px 8px}
+.row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:3px 3px 14px;scrollbar-color:#574246 transparent}.row .card{flex:0 0 clamp(172px,21vw,236px);scroll-snap-align:start}.row.wide .card{flex-basis:clamp(240px,28vw,330px)}
+@media(max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:20px 12px}.grid.wide{grid-template-columns:1fr}.p b{font-size:16px;padding:54px 10px 10px}.tri button{font-size:13px}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding-top:26px;align-items:center}.bar h2{font-size:38px;flex:1 1 100%}.bar select{width:auto;flex:0 1 180px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips [aria-pressed=true]{background:var(--ink);color:#1b1108;border-color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(74px,1fr));gap:8px;overflow-x:auto;padding:3px}.days button{flex-direction:column;gap:0;line-height:1.35;padding:9px 4px}.days b{font:700 24px/1.2 "El Messiri",Tahoma,sans-serif}.days [aria-pressed=true]{background:var(--gold);color:#1b1108;border-color:var(--gold)}
+.ep{display:grid;grid-template-columns:86px 62px minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line)}.ep time{font:700 21px/1.2 "El Messiri",Tahoma,sans-serif;color:var(--gold)}.ep time small{display:block;font:400 13px "IBM Plex Sans Arabic",Tahoma,sans-serif;color:var(--dim)}.ep .p b{display:none}.ep .p{border-radius:6px}.ep .t b{display:block;font-weight:600;font-size:17px}.ep .t span{color:var(--dim);font-size:14px;display:block;text-align:right}.ep .tri{width:222px}.ep.past time{color:var(--dim)}
+@media(max-width:760px){.ep{grid-template-columns:62px 52px minmax(0,1fr);gap:10px}.ep time{font-size:17px}.ep .tri{grid-column:1/-1;width:auto}}
+.empty{padding:34px 0;color:var(--dim);max-width:58ch}.hint{font-size:14px;color:var(--dim);margin:0}
+.yt{display:flex;gap:8px;flex:1 1 100%;max-width:720px}.yt button{flex:none}
+footer{border-top:1px solid var(--line);margin-top:54px;padding-block:22px;color:var(--dim);font-size:14px}footer p{margin:0 0 8px}
+dialog{background:var(--up);color:var(--ink);border:1px solid #6a5054;border-radius:16px;padding:0;width:min(1040px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto}dialog::backdrop{background:#000d}
+.det{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:32px;padding:30px}.det.v{grid-template-columns:minmax(0,1fr)}.det.v .p{aspect-ratio:16/9;max-width:640px}
+.det .back{position:absolute;inset:0;z-index:-1;height:430px;overflow:hidden;-webkit-mask:linear-gradient(#000a,#0000);mask:linear-gradient(#000a,#0000)}.det .back i{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(36px) brightness(.55)}
+.det h2{font-size:38px}.det .en{display:block;font-size:18px;color:var(--dim);text-align:right}.det h4{margin:24px 0 9px;font:700 19px "El Messiri",Tahoma,sans-serif;color:var(--gold)}.det .sum{font-size:17px;margin:0;max-width:65ch}
+.side{display:flex;flex-direction:column;gap:10px}.meta{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--dim);margin-top:10px}.meta strong{color:var(--gold)}
+.st{display:flex;flex-wrap:wrap;gap:8px}.st [aria-pressed=true]{background:var(--gold);color:#1b1108;border-color:var(--gold);font-weight:600}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;max-height:222px;overflow:auto;margin-top:12px;padding:3px}.eps button{padding:0;font-size:15px}.eps .s{background:#23724b;border-color:#23724b}.eps .f{opacity:.5}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.f .w{grid-column:1/-1}label{font-size:14px;color:var(--dim)}.f label>*{color:var(--ink);font-size:16px;display:block;margin-top:3px}
+.end{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+@media(max-width:700px){.det{grid-template-columns:minmax(0,1fr);padding:18px;gap:18px}.side .p{max-width:240px;margin:auto;width:100%}.det.v .p{max-width:none}.det h2{font-size:29px}}
+form{padding:26px}form h2{font-size:34px;margin-bottom:12px}.find{display:flex;gap:8px;margin:4px 0 8px}.find button{flex:none}#found{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:14px;margin:12px 0}#found .p b{font-size:14px;padding:40px 9px 9px}
+summary{cursor:pointer;min-height:44px;color:var(--gold);padding-top:10px}
+#toast{position:fixed;inset:auto 16px 18px;margin:0 auto;height:auto;max-width:470px;width:auto;background:var(--ink);color:#1b1108;border:0;border-radius:10px;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 16px}#toast button{background:#1b1108;color:var(--ink)}
+</style></head><body>
+<header><div class="in"><h1>متابعاتي</h1><nav id="nav" aria-label="الأقسام"></nav><input id="q" type="search" placeholder="ابحث" aria-label="ابحث في الموقع"><button id="syn">الأجهزة</button><button id="add" class="pri">أضف عمل</button></div></header>
+<div id="hero" hidden></div><main class="in" id="main"></main>
+<footer><div class="in"><p id="fresh" role="status"></p><p>بوسترات الأنمي ومواعيده من AniList، والمسلسلات من TVmaze، والأفلام من ويكيبيديا، والمقاطع من يوتيوب. المواعيد بتوقيت جهازك وحسب العرض في بلد العمل.</p><p id="where"></p><p>خذ نسخة من قائمتك كل فترة: <button id="out">احفظ نسخة</button> <button id="inp">افتح ملف</button> <button id="now">حدّث الآن</button><input type="file" id="load" accept=".json" hidden></p></div></footer>
+<dialog id="dlg" aria-label="تفاصيل العمل"></dialog>
+<dialog id="form" aria-label="إضافة عمل"><form id="fm"><h2 id="ft">أضف عمل</h2><div id="web"><label for="f-q">اكتب اسم أنمي أو فيلم أو مسلسل بالإنجليزي، أو الصق رابط يوتيوب</label><div class="find"><input id="f-q" dir="auto" autocomplete="off" placeholder="Naruto, Interstellar, Kurulus Osman"><button type="button" id="f-go" class="pri">ابحث</button></div><p class="hint" id="f-msg" role="status"></p><div id="found"></div></div>
+<details id="man"><summary>البيانات والتعديل اليدوي</summary><div class="f"><label class="w">الاسم بالعربي<input id="f-ar" maxlength="160" dir="auto"></label><label class="w">الاسم بالإنجليزي<input id="f-name" maxlength="200" dir="auto"></label><label>النوع<select id="f-kind"></select></label><label>السنة<input id="f-year" maxlength="4" inputmode="numeric"></label><label>عدد الحلقات<input id="f-eps" type="number" min="1" max="5000"></label><label class="w">الملخص<textarea id="f-desc" rows="3" maxlength="1500"></textarea></label><label class="w">رابط البوستر<input id="f-poster" dir="ltr" placeholder="https://"></label><label class="w">رابط المشاهدة<input id="f-link" dir="ltr" placeholder="https://"></label></div><div class="end"><button class="pri">حفظ</button></div></details><div class="end"><button type="button" id="f-x">إغلاق</button></div></form></dialog>
+<dialog id="sy" aria-label="ربط الأجهزة"><div style="padding:26px" id="sy-in"></div></dialog><input type="file" id="pick" accept="image/*" hidden><div id="toast" role="status" popover="manual" hidden><span id="tmsg"></span><button id="undo">تراجع</button></div>
+<script>//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(row * cellSize, col * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+</script><script>// Original cover art: a scene, one object in front of it, and a palette. All shapes are drawn here.
+window.ART=(()=>{
+const P={ // sky top, sky bottom, far, near, accent, light
+red:['#3a0713','#e8472f','#9c1f2b','#23060d','#ffc247','#ffe9c9'],night:['#070b24','#2c4a9a','#1b2a63','#060817','#ffd66b','#e9efff'],teal:['#04252e','#2aa79b','#0f5f67','#03161c','#ffcf5a','#e4fff6'],
+violet:['#1b0838','#a24bd0','#552383','#10051f','#ff8fb8','#f7e6ff'],rose:['#6b1238','#ff9aa8','#c23f6b','#3a0a20','#fff0b8','#fff3f1'],gold:['#5a1f08','#ffbf52','#b9591a','#2c0e04','#e8392b','#fff3d2'],
+green:['#08281a','#8fc65a','#2c6b3c','#05170e','#ffe07a','#f4ffdc'],ice:['#123a66','#bfe6f5','#5b93bd','#0c2440','#ff6a5c','#ffffff'],blood:['#090304','#8d0f1c','#430911','#050102','#f4efe6','#ffd9d0'],dusk:['#22184a','#ff8a5c','#7a3563','#170d2c','#ffe08a','#fff0e0'],
+acid:['#10160a','#b8c832','#56661a','#0a0e05','#ff5330','#fbffe0'],sky:['#1d6fc4','#c8efff','#5aa4dc','#123e70','#ffcc33','#ffffff']};
+let N=0;const rng=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
+const rc=(x,y,w,h,f,o='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${o}/>`,ci=(x,y,r,f,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${o}/>`,pa=(d,f,o='')=>`<path d="${d}" fill="${f}" ${o}/>`,ln=(d,c,w,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const stars=(r,c,n=40)=>rep(n,()=>ci(r()*300,r()*240,.6+r()*1.5,c,`opacity="${(.3+r()*.7).toFixed(2)}"`));
+const ridge=(r,y,h,n)=>{let d=`M0 450V${y}`;for(let i=0;i<=n;i++)d+=`L${i*300/n} ${y-(i%2?h*(.5+r()*.5):h*r()*.25)}`;return d+'V450Z'};
+const S={
+city:(p,r)=>stars(r,p[5],25)+[[p[2],210,.55],[p[3],275,1]].map(([c,y,o],k)=>{let x=-5,s='';while(x<300){const w=22+r()*30,h=40+r()*120,t=y-h+60;s+=rc(x,t,w,450,c);for(let a=x+5;a<x+w-5;a+=8)for(let b=t+8;b<y+90;b+=12)if(r()>.55)s+=rc(a,b,4,6,p[4],`opacity="${k?.85:.4}"`);x+=w+2}return s}).join(''),
+castle:(p,r)=>ci(220,90,46,p[5],'opacity=".85"')+pa(ridge(r,300,70,8),p[2])+`<g fill="${p[3]}">`+[[60,150,34],[104,105,40],[152,70,46],[206,120,36],[248,165,30]].map(([x,y,w])=>`<path d="M${x-4} ${y}L${x+w/2} ${y-58}L${x+w+4} ${y}Z"/><rect x="${x}" y="${y}" width="${w}" height="300"/>`).join('')+'</g>'+[[72,190],[120,150],[170,120],[170,170],[220,170],[120,210]].map(([x,y])=>pa(`M${x} ${y}v-12a5 6 0 0 1 10 0v12z`,p[4])).join('')+pa('M0 330Q150 270 300 330V450H0Z',p[3]),
+forest:(p,r)=>ci(150,130,95,p[5],'opacity=".3"')+ci(150,130,55,p[5],'opacity=".45"')+[[p[2],.6,10,250],[p[3],1,7,330]].map(([c,o,n,y])=>rep(n,i=>{const x=(i+r()*.7)*300/n-10,h=150+r()*110;return[0,1,2].map(k=>pa(`M${x-34+k*7} ${y-k*h*.24}L${x} ${y-h*.45-k*h*.26}L${x+34-k*7} ${y-k*h*.24}Z`,c)).join('')+rc(x-4,y,8,200,c)})).join('')+pa('M0 330Q150 300 300 335V450H0Z',p[3]),
+dungeon:(p,r)=>rc(0,0,300,450,p[3])+[0,1,2,3].map(k=>{const s=1-k*.2,w=130*s,y=300;return pa(`M${150-w} 450V${140+k*18}A${w} ${w} 0 0 1 ${150+w} ${140+k*18}V450Z`,[p[2],p[0],p[2],p[1]][k],`opacity="${[.55,.9,.8,1][k]}"`)}).join('')+[34,266].map(x=>ci(x,180,38,p[4],'opacity=".25"')+pa(`M${x-9} 190Q${x-12} 168 ${x} 150Q${x+13} 170 ${x+9} 190Z`,p[4])+rc(x-4,190,8,46,p[2])).join('')+pa('M0 360L110 310H190L300 360V450H0Z',p[3]),
+school:(p,r)=>ci(60,80,34,p[5],'opacity=".9"')+rc(30,170,240,200,p[5],'opacity=".92"')+rc(30,170,240,10,p[2])+pa('M120 170V110H180V170Z',p[5])+pa('M112 112L150 78L188 112Z',p[2])+ci(150,135,15,p[3])+ln('M150 135V126M150 135H157',p[5],2.5)+rep(3,j=>rep(7,i=>rc(42+i*32,192+j*38,22,24,p[2],'opacity=".75"')))+pa('M0 300Q40 262 90 300T190 305T300 290V450H0Z',p[3])+rep(26,()=>{const x=r()*300,y=r()*330;return pa(`M${x} ${y}q5-5 9 0q-4 6-9 0z`,p[4])}),
+mountain:(p,r)=>ci(205,110,52,p[5],'opacity=".9"')+pa(ridge(r,290,150,6),p[2],'opacity=".6"')+pa(ridge(r,330,130,8),p[2])+pa(ridge(r,380,90,10),p[3]),
+sea:(p,r)=>ci(150,200,72,p[4])+rc(0,215,300,235,p[2])+rep(16,i=>rc(150-70*(1-i/18)*(.5+r()),222+i*9,140*(1-i/18)*(.5+r()*.6),3,p[4],'opacity=".7"'))+rep(5,i=>pa(`M${30+i*58} ${70+r()*60}q8-9 15 0q8-9 15 0q-8-4-15 5q-7-9-15-5z`,p[3]))+pa('M0 350Q80 325 160 350T300 345V450H0Z',p[3]),
+ruins:(p,r)=>ci(75,110,60,p[4],'opacity=".8"')+rep(8,i=>{const x=i*40-10+r()*10,h=70+r()*120;return pa(`M${x} 450V${300-h}l8 ${10+r()*16}l9-${18+r()*14}l10 22l${6+r()*6}-8V450Z`,i%2?p[2]:p[3],i%2?'opacity=".75"':'')})+pa('M0 335L60 318L130 338L210 312L300 340V450H0Z',p[3]),
+room:(p,r)=>rc(0,0,300,450,p[3])+rc(50,50,200,210,p[1])+ci(190,110,30,p[5])+pa('M50 260V215Q100 180 150 215T250 200V260Z',p[2])+ln('M150 50V260M50 155H250M50 50H250V260H50Z',p[5],7)+pa('M20 30Q70 140 30 290H0V30Z',p[2])+pa('M280 30Q230 140 270 290H300V30Z',p[2])+rc(0,300,300,150,p[2])+rc(0,300,300,9,p[4]),
+street:(p,r)=>stars(r,p[5],22)+[0,1].map(s=>`<g transform="${s?'translate(300 0) scale(-1 1)':''}">`+pa('M0 90L96 165V450H0Z',p[3])+pa('M0 70L112 156V172L0 96Z',p[2])+rep(3,i=>rc(12+i*27,195+i*9,17,44-i*7,p[4],'opacity=".8"'))+'</g>').join('')+pa('M96 300H204L300 450H0Z',p[2])+ln('M0 120Q150 185 300 120',p[3],2)+rep(5,i=>{const x=40+i*55,y=136+Math.sin(i*Math.PI/4)*25;return ci(x,y+9,20,p[4],'opacity=".25"')+`<ellipse cx="${x}" cy="${y+9}" rx="9" ry="12" fill="${i%2?p[4]:p[5]}"/>`}),
+stage:(p,r)=>[40,105,195,260].map((x,i)=>pa(`M${x} 0L${150+(i-1.5)*100-45} 350H${150+(i-1.5)*100+45}Z`,i%2?p[4]:p[5],'opacity=".28"')).join('')+`<ellipse cx="150" cy="330" rx="170" ry="36" fill="${p[2]}"/>`+rep(24,()=>ci(r()*300,r()*260,1+r()*3,p[4],'opacity=".8"'))+rep(13,i=>ci(i*25,385+r()*14,17,p[3])+rc(i*25-17,392,34,70,p[3])),
+palace:(p,r)=>ci(150,130,82,p[4],'opacity=".9"')+[[150,330,1.25],[150,255,.95],[150,190,.66]].map(([x,y,s])=>rc(x-70*s,y-44*s,140*s,60*s,p[2])+rep(5,i=>rc(x-60*s+i*26*s,y-36*s,13*s,40*s,p[5],'opacity=".55"'))+pa(`M${x-120*s} ${y-36*s}Q${x-80*s} ${y-46*s} ${x-62*s} ${y-78*s}H${x+62*s}Q${x+80*s} ${y-46*s} ${x+120*s} ${y-36*s}Q${x} ${y-50*s} ${x-120*s} ${y-36*s}Z`,p[3])).join('')+rc(0,345,300,105,p[3]),
+space:(p,r)=>stars(r,p[5],90)+ci(222,110,62,p[2])+pa('M222 48a62 62 0 0 1 0 124a80 80 0 0 0 0-124z',p[3],'opacity=".6"')+`<ellipse cx="222" cy="110" rx="98" ry="17" fill="none" stroke="${p[4]}" stroke-width="5" transform="rotate(-18 222 110)"/>`+pa('M0 350Q150 280 300 350V450H0Z',p[2])+ci(60,345,20,p[3],'opacity=".5"')+ci(230,350,12,p[3],'opacity=".5"'),
+war:(p,r)=>ci(150,170,85,p[4],'opacity=".75"')+pa(ridge(r,290,60,7),p[2])+rep(15,i=>{const x=i*22+r()*10,h=90+r()*70,t=(r()-.5)*24;return ln(`M${x} 340L${x+t} ${340-h}`,p[3],3)+(i%4===1?pa(`M${x+t} ${340-h}l38 8l-9 14l9 14l-38 8z`,p[4]==='#f4efe6'?p[1]:p[2]):pa(`M${x+t} ${326-h}l-5 16h10z`,p[3]))})+pa('M0 325Q150 300 300 328V450H0Z',p[3]),
+shop:(p,r)=>stars(r,p[5],20)+rc(30,120,240,230,p[2])+rc(46,190,208,120,p[5],'opacity=".95"')+rep(3,j=>rc(46,222+j*32,208,4,p[2])+rep(9,i=>rc(54+i*22,206+j*32+r()*5,13,15,[p[4],p[1],p[3]][(i*7+j)%3])))+rep(8,i=>pa(`M${22+i*32} 150h32v22a16 14 0 0 1-32 0z`,i%2?p[5]:p[4]))+rc(22,138,256,14,p[3])+rc(0,345,300,105,p[3])+ci(75,110,30,p[4],'opacity=".2"')};
+// objects sit round (0,0), about 150 tall; l light, d shade, a accent, k dark
+const O={
+sword:(l,d,a,k)=>pa('M-11-92L0-116L0 42H-11Z',l)+pa('M11-92L0-116L0 42H11Z',d)+pa('M-40 40H40L32 54H-32Z',a)+rc(-6,54,12,36,k)+ci(0,96,10,a),
+swords:(l,d,a,k)=>[-36,36].map(t=>`<g transform="rotate(${t})">${O.sword(l,d,a,k)}</g>`).join(''),
+katana:(l,d,a,k)=>`<g transform="rotate(32)">`+pa('M-7 36Q-22-50 0-120Q-4-50 7 36Z',l)+pa('M0-120Q-4-50 7 36H2Q-9-50 0-120Z',d)+`<ellipse cx="0" cy="40" rx="21" ry="7" fill="${a}"/>`+rc(-7,46,14,62,k)+rep(4,i=>pa(`M-7 ${54+i*13}l7-5l7 5l-7 5z`,l))+'</g>',
+staff:(l,d,a,k)=>ln('M0-40L0 110',d,9)+ln('M-3-40L-3 110',l,3)+ln('M0-38Q-42-52-26-90M0-38Q42-52 26-90',d,8)+pa('M0-112L20-84L0-52L-20-84Z',a)+pa('M0-112L0-52L-20-84Z',l,'opacity=".6"'),
+potion:(l,d,a,k)=>pa('M-16-80H16V-38L54 48Q58 82 24 84H-24Q-58 82-54 48L-16-38Z',l,'opacity=".9"')+pa('M-34 4H34L50 50Q54 76 24 78H-24Q-54 76-50 50Z',a)+ci(-14,40,8,l,'opacity=".8"')+ci(12,24,5,l,'opacity=".8"')+ci(20,56,6,l,'opacity=".8"')+rc(-21,-96,42,19,d),
+book:(l,d,a,k)=>pa('M0-46Q-50-72-90-50V54Q-50 34 0 60Z',l)+pa('M0-46Q50-72 90-50V54Q50 34 0 60Z',d)+rep(4,i=>ln(`M-74 ${-28+i*18}Q-44 ${-40+i*18}-14 ${-24+i*18}`,k,3,'opacity=".5"')+ln(`M74 ${-28+i*18}Q44 ${-40+i*18} 14 ${-24+i*18}`,k,3,'opacity=".5"'))+pa('M0-120l9 24l25 2l-20 16l7 25l-21-14l-21 14l7-25l-20-16l25-2z',a),
+dice:(l,d,a,k)=>pa('M0-88L74-44V42L0 86L-74 42V-44Z',d)+pa('M0-54L-46 30H46Z',l)+pa('M0-88L0-54L46 30L74-44Z',a,'opacity=".85"')+pa('M0-88L0-54L-46 30L-74-44Z',a)+`<text x="0" y="18" font-size="44" font-weight="700" text-anchor="middle" fill="${k}" font-family="Georgia,serif">1</text>`,
+cards:(l,d,a,k)=>[-24,0,24].map((t,i)=>`<g transform="rotate(${t} 0 90)">${rc(-38,-70,76,112,i===1?l:d,'rx="8"')}${rc(-30,-62,60,96,'none',`rx="5" stroke="${a}" stroke-width="4"`)}${pa('M0-42L20-14L0 14L-20-14Z',a)}</g>`).join(''),
+crystal:(l,d,a,k)=>pa('M0-106L40-50L24 78H-24L-40-50Z',a)+pa('M0-106L-40-50L-24 78L-4-40Z',l,'opacity=".75"')+pa('M0-106L40-50L24 78L6-40Z',d,'opacity=".7"')+pa('M-62-6L-38 18L-44 78H-74L-84 22Z',l,'opacity=".8"')+pa('M62 4L84 28L74 78H42L40 26Z',d),
+heart:(l,d,a,k)=>pa('M0 78C-110 6-88-76-40-76C-16-76 0-54 0-42C0-54 16-76 40-76C88-76 110 6 0 78Z',a)+pa('M0 78C110 6 88-76 40-76C62-40 50 20 0 78Z',k,'opacity=".25"')+`<ellipse cx="-44" cy="-42" rx="13" ry="20" fill="${l}" opacity=".8" transform="rotate(28 -44 -42)"/>`,
+hearts:(l,d,a,k)=>`<g transform="translate(-26 14) scale(.72) rotate(-14)">${O.heart(l,d,a,k)}</g><g transform="translate(48 -40) scale(.46) rotate(16)">${O.heart(l,d,l,k)}</g>`,
+phone:(l,d,a,k)=>`<g transform="rotate(-10)">`+rc(-44,-92,88,172,k,'rx="14"')+rc(-36,-78,72,138,l,'rx="4"')+rc(-28,-64,46,24,a,'rx="10"')+rc(-16,-30,44,20,d,'rx="10"')+rc(-28,0,52,24,a,'rx="10"')+ci(0,70,5,l)+'</g>',
+moon:(l,d,a,k)=>ci(0,-10,86,a,'opacity=".25"')+pa('M28-84A78 78 0 1 0 28 64A62 62 0 1 1 28-84Z',a)+rep(3,i=>{const[x,y,s]=[[46,-46,1],[72,6,.7],[30,20,.5]][i];return pa(`M${x} ${y-16*s}l${4*s} ${12*s}l${12*s} ${4*s}l${-12*s} ${4*s}l${-4*s} ${12*s}l${-4*s} ${-12*s}l${-12*s} ${-4*s}l${12*s} ${-4*s}z`,l)}),
+cat:(l,d,a,k)=>pa('M44 84Q96 60 74 8',k,'opacity="0"')+ln('M40 72Q98 62 76 6',k,13)+pa('M-46 86Q-52 0-20-22H20Q52 0 46 86Z',k)+pa('M-46-84L-34-44Q-52-22-34 2Q0 24 34 2Q52-22 34-44L46-84L14-58H-14Z',k)+[-17,17].map(x=>`<ellipse cx="${x}" cy="-26" rx="9" ry="11" fill="${a}"/><rect x="${x-2}" y="-36" width="4" height="20" rx="2" fill="${k}"/>`).join('')+ln('M-32 30Q-38 56-34 80',l,3,'opacity=".35"'),
+dragon:(l,d,a,k)=>pa('M0-20Q-60-120-130-70Q-100-66-104-34Q-78-46-70-14Q-44-30-22 10Z',k)+pa('M0-20Q60-120 130-70Q100-66 104-34Q78-46 70-14Q44-30 22 10Z',k)+pa('M-20-28Q-22-74-40-92L-12-78Q0-96 12-78L40-92Q22-74 20-28Q40 30 8 64Q-10 90 24 104Q-34 106-22 62Q-40 20-20-28Z',k)+[-8,8].map(x=>pa(`M${x-5}-62l10 0l-5 9z`,a)).join(''),
+ramen:(l,d,a,k)=>ln('M34-96L8-16M58-90L22-14',d,6)+`<ellipse cx="0" cy="-8" rx="88" ry="24" fill="${k}"/><ellipse cx="0" cy="-10" rx="78" ry="18" fill="${a}"/>`+rep(6,i=>ln(`M${-58+i*16}-8q8-12 16 0t16 0`,l,4))+ci(-32,-14,15,l)+ci(-32,-14,7,a)+pa('M-88-6Q-80 74-34 78H34Q80 74 88-6Q0 34-88-6Z',l)+pa('M20 20Q60 14 88-6Q80 74 34 78H10Z',d,'opacity=".7"')+ln('M-68 32Q0 58 68 32',k,5,'opacity=".6"')+ln('M-30-50q-14-16 0-30t0-28',l,5,'opacity=".6"'),
+fish:(l,d,a,k)=>ln('M-84 96Q10 40 66-94',k,6)+ln('M66-94Q84-20 30 2',l,1.8)+`<g transform="rotate(-34 10 20)">`+pa('M-46 20Q-4-22 46 20Q-4 62-46 20Z',a)+pa('M-38 20L-74-4V44Z',a)+pa('M-46 20Q-4 62 46 20Z',k,'opacity=".25"')+ci(26,14,5,k)+'</g>',
+crown:(l,d,a,k)=>pa('M-76 50L-88-46L-42-8L0-76L42-8L88-46L76 50Z',a)+pa('M0-76L42-8L88-46L76 50H0Z',k,'opacity=".2"')+rc(-76,50,152,18,d)+[-88,0,88].map((x,i)=>ci(x,i===1?-80:-50,9,l)).join('')+[-40,0,40].map(x=>ci(x,30,8,l)).join(''),
+mask:(l,d,a,k)=>pa('M-58-70Q0-96 58-70Q72 20 0 90Q-72 20-58-70Z',l)+pa('M0-83Q34-82 58-70Q72 20 0 90Z',d,'opacity=".55"')+[-26,26].map(x=>pa(`M${x-17}-18q17-18 34 0q-17 12-34 0z`,k)).join('')+pa('M-20 40Q0 28 20 40Q0 62-20 40Z',a)+pa('M-46-44l34-4v8l-32 4zM46-44l-34-4v8l32 4z',a),
+coins:(l,d,a,k)=>[[-42,4],[24,6],[-8,3]].map(([x,n],j)=>rep(n,i=>`<ellipse cx="${x}" cy="${78-i*15-j*-2}" rx="36" ry="13" fill="${d}"/><ellipse cx="${x}" cy="${72-i*15+j*2}" rx="36" ry="13" fill="${a}"/>`)).join('')+`<g transform="rotate(14 26 -66)"><circle cx="26" cy="-66" r="31" fill="${a}"/><circle cx="26" cy="-66" r="22" fill="none" stroke="${l}" stroke-width="5"/></g>`,
+pen:(l,d,a,k)=>rc(-70,-62,112,142,l,'rx="4" transform="rotate(-8)"')+ln('M-54-20Q-24-50 4-16T34-26M-50 20Q-20 0 16 18M-46 48H0',d,4)+`<g transform="rotate(38 30 0)">`+rc(22,-112,20,100,a)+rc(34,-112,8,100,k,'opacity=".25"')+pa('M22-12L32 34L42-12Z',l)+pa('M28 14L32 34L36 14Z',k)+'</g>',
+lipstick:(l,d,a,k)=>pa('M-24-30V-76Q0-116 24-92V-30Z',a)+pa('M4-100Q16-100 24-92V-30H4Z',k,'opacity=".22"')+rc(-28,-32,56,36,l)+rc(-36,2,72,86,k)+rc(-28,8,10,72,l,'opacity=".35"')+rc(-36,2,72,7,a),
+shield:(l,d,a,k)=>pa('M0-92Q40-70 78-70Q84 40 0 96Q-84 40-78-70Q-40-70 0-92Z',d)+pa('M0-92V96Q-84 40-78-70Q-40-70 0-92Z',l)+pa('M0-56L14-16L54-14L22 10L34 50L0 26L-34 50L-22 10L-54-14L-14-16Z',a),
+fan:(l,d,a,k)=>rep(9,i=>`<g transform="rotate(${-64+i*16} 0 70)">${pa('M-13-76Q0-88 13-76L4 66H-4Z',i%2?l:a)}</g>`)+ci(0,72,10,k),
+bat:(l,d,a,k)=>pa('M0-18Q-10-30-14-46L-4-34H4L14-46Q10-30 0-18ZM0-34Q-14-26-26-26Q-60-70-118-60Q-92-36-94-4Q-72-18-58 12Q-36-4-22 30Q-8 22 0 52Q8 22 22 30Q36-4 58 12Q72-18 94-4Q92-36 118-60Q60-70 26-26Q14-26 0-34Z',k)+ci(-6,-24,3,a)+ci(6,-24,3,a),
+robot:(l,d,a,k)=>pa('M-52-34L-36-84H36L52-34V44L26 82H-26L-52 44Z',l)+pa('M0-84H36L52-34V44L26 82H0Z',d)+pa('M-42-24L-6-10V6L-42-6ZM42-24L6-10V6L42-6Z',a)+rc(-4,-98,8,40,a)+rc(-20,36,40,6,k)+rc(-16,50,32,6,k)+rc(-66,-20,14,50,k)+rc(52,-20,14,50,k),
+cuffs:(l,d,a,k)=>[[-42,-14],[42,24]].map(([x,y])=>ci(x,y,36,'none',`stroke="${d}" stroke-width="15"`)+ci(x-2,y-2,36,'none',`stroke="${l}" stroke-width="6"`)).join('')+rep(4,i=>`<ellipse cx="${-12+i*8}" cy="${-2+i*5}" rx="8" ry="5" fill="none" stroke="${a}" stroke-width="4"/>`),
+mic:(l,d,a,k)=>`<g transform="rotate(24)">`+pa('M-15-24H15L8 104H-8Z',k)+rc(-20,-34,40,14,a)+ci(0,-66,36,l)+rep(5,i=>ln(`M${-30+i*15}-${92-Math.abs(i-2)*8}V-${40+Math.abs(i-2)*6}`,d,3)+ln(`M-32 ${-88+i*11}H32`,d,2,'opacity=".7"'))+'</g>',
+guitar:(l,d,a,k)=>`<g transform="rotate(30)">`+rc(-6,-118,12,110,k)+pa('M-11-132H11L8-112H-8Z',l)+pa('M-28-12Q-44 20-30 34Q-62 62-42 92Q0 118 42 92Q62 62 30 34Q44 20 28-12Q0 8-28-12Z',a)+pa('M6 2Q20-2 28-12Q44 20 30 34Q62 62 42 92Q24 104 6 106Z',k,'opacity=".25"')+ci(0,44,14,k)+ln('M-3-110V80M3-110V80',l,1.5)+rc(-16,76,32,7,k)+'</g>',
+car:(l,d,a,k)=>pa('M-90 30Q-92-6-54-10Q-42-54 0-54Q44-54 56-10Q92-6 90 30Q88 46 70 46H-70Q-88 46-90 30Z',l)+pa('M-44-10Q-34-42-4-42V-10ZM6-42Q36-40 46-10H6Z',k)+[-48,48].map(x=>ci(x,46,20,k)+ci(x,46,9,a)).join('')+ci(-80,14,7,a),
+ufo:(l,d,a,k)=>pa('M-34 20L-76 110H76L34 20Z',a,'opacity=".4"')+pa('M-38-14A38 40 0 0 1 38-14Z',l,'opacity=".85"')+`<ellipse cx="0" cy="0" rx="90" ry="24" fill="${d}"/><ellipse cx="0" cy="-6" rx="90" ry="20" fill="${l}"/>`+[-58,-20,20,58].map(x=>ci(x,0,7,a)).join(''),
+eye:(l,d,a,k)=>pa('M-100 0Q0-86 100 0Q0 86-100 0Z',l)+ci(0,0,41,a)+ci(0,0,24,k)+ci(-13,-14,8,l)+ln('M-70-46L-84-68M-28-62L-34-88M28-62L34-88M70-46L84-68',k,6),
+flower:(l,d,a,k)=>ln('M0 0Q10 50-6 110',k,7)+pa('M0 64Q40 34 62 56Q34 86 0 64Z',k)+rep(6,i=>`<g transform="rotate(${i*60} 0 -24)"><ellipse cx="0" cy="-64" rx="22" ry="36" fill="${i%2?l:d}"/></g>`)+ci(0,-24,19,a),
+foot:(l,d,a,k)=>pa('M-34 86Q-52 10-34-34Q0-64 36-30Q46 4 24 30Q12 50 18 84Q-8 106-34 86Z',k)+[[-34,-62,13],[-10,-76,12],[12,-74,10],[30,-64,9],[45,-50,8]].map(([x,y,r])=>ci(x,y,r,k)).join('')+rep(5,i=>rc(-80+i*36,104-(i%2)*14,20,26+(i%2)*14,a)),
+capsule:(l,d,a,k)=>pa('M-64 0A64 64 0 0 1 64 0Z',l,'opacity=".75"')+pa('M0-54l12 24l26 4l-19 18h-38l-19-18l26-4z',a)+pa('M-64 0A64 64 0 0 0 64 0Z',a)+pa('M10 0H64A64 64 0 0 1 10 63Z',k,'opacity=".25"')+rc(-68,-6,136,12,k,'rx="6"')+rep(4,i=>{const[x,y]=[[-84,-70],[82,-60],[90,50],[-88,46]][i];return pa(`M${x} ${y-12}l3 9l9 3l-9 3l-3 9l-3-9l-9-3l9-3z`,l)}),
+skull:(l,d,a,k)=>pa('M0-88Q70-88 68-18Q66 16 42 26V62H-42V26Q-66 16-68-18Q-70-88 0-88Z',l)+pa('M0-88Q70-88 68-18Q66 16 42 26V62H10Q60-20 0-88Z',d,'opacity=".6"')+ci(-28,-14,18,k)+ci(28,-14,18,k)+ci(-28,-12,6,a)+ci(28,-12,6,a)+pa('M0 6L-9 26H9Z',k)+ln('M-20 42V60M0 42V60M20 42V60',k,4),
+lantern:(l,d,a,k)=>ci(0,0,96,a,'opacity=".22"')+ln('M0-112V-74',k,4)+rc(-28,-78,56,12,k)+`<ellipse cx="0" cy="0" rx="58" ry="68" fill="${a}"/>`+rep(5,i=>ln(`M${-58*Math.sin((i+1)*Math.PI/6)} ${-68*Math.cos((i+1)*Math.PI/6)}H${58*Math.sin((i+1)*Math.PI/6)}`,k,2,'opacity=".45"'))+`<ellipse cx="-20" cy="-12" rx="12" ry="32" fill="${l}" opacity=".6"/>`+rc(-28,64,56,12,k)+ln('M0 76V106',k,5),
+helmet:(l,d,a,k)=>pa('M-60-4Q-62-80 0-82Q62-80 60-4L74 40L44 32V4H-44V32L-74 40Z',k)+pa('M-14-70Q-46-112-72-104Q-56-82-30-58ZM14-70Q46-112 72-104Q56-82 30-58Z',a)+ci(0,-64,13,a)+pa('M-44 4H44V34Q40 76 0 86Q-40 76-44 34Z',d)+pa('M-34 14L-8 22V32L-34 26ZM34 14L8 22V32L34 26Z',k)+ln('M-60-20Q0-44 60-20',l,4),
+ball:(l,d,a,k)=>[[-34,34,40,a],[40,46,28,l],[16,-34,32,d]].map(([x,y,r,c])=>ci(x,y,r,c)+ci(x-r*.3,y-r*.35,r*.22,l,'opacity=".8"')).join('')+ln('M16-2Q20 60 4 108',k,2),
+star:(l,d,a,k)=>pa('M0-96L26-32L94-28L42 16L60 84L0 46L-60 84L-42 16L-94-28L-26-32Z',a)+pa('M0-96L26-32L94-28L42 16L60 84L0 46L0 0Z',k,'opacity=".2"')+pa('M0-96L0 0L-26-32Z',l,'opacity=".6"'),
+letter:(l,d,a,k)=>`<g transform="rotate(-8)">`+rc(-84,-54,168,112,l,'rx="5"')+pa('M-84 58L-14 0H14L84 58Z',d)+pa('M-84-54L0 20L84-54Z',l,`stroke="${d}" stroke-width="4"`)+`<g transform="translate(0 12) scale(.26)">${O.heart(l,d,a,k)}</g></g>`,
+film:(l,d,a,k)=>`<g transform="rotate(-12 -80 -40)">${rc(-84,-66,168,28,k,'rx="4"')}${rep(5,i=>pa(`M${-76+i*34}-66h16l-12 28h-16z`,l))}</g>`+rc(-84,-34,168,112,k,'rx="6"')+rep(5,i=>pa(`M${-76+i*34}-34h16l12 26h-16z`,l))+pa('M-18 8L30 34L-18 60Z',a),
+tv:(l,d,a,k)=>ln('M0-52L-34-96M0-52L34-96',k,6)+rc(-92,-54,184,128,k,'rx="14"')+rc(-78,-42,156,102,a,'rx="8"')+pa('M-78 52V8L-30-24L78 60H-70Q-78 60-78 52Z',l,'opacity=".3"')+pa('M-16-14L26 9L-16 32Z',l)+rc(-54,74,16,18,k)+rc(38,74,16,18,k)};
+const X={63476:'castle crown rose',65451:'room tv sky',65025:'forest cat green',61015:'dungeon shield red',63424:'mountain book violet',63419:'street mask dusk',63763:'dungeon staff teal',63998:'mountain staff green',64467:'shop potion night',65223:'room ball gold',65053:'street ramen red',64524:'city potion violet',62605:'palace fan gold',65078:'city star sky',65852:'forest heart rose',63256:'mountain staff dusk',61304:'school hearts rose',65066:'war katana red',62311:'palace flower violet',63730:'castle swords ice',64466:'sea fish sky',57821:'palace katana green',62808:'city cuffs rose',64950:'ruins skull violet',61756:'mountain capsule sky',64608:'ruins eye acid',63038:'room star violet',65584:'castle mask violet',61035:'street guitar acid',63174:'school moon violet',60253:'dungeon dice violet',63640:'stage lipstick rose',65437:'sea swords gold',64906:'school letter ice',63193:'city shield gold',62989:'room pen rose',62100:'forest lantern green',64439:'stage fan gold',63215:'war helmet gold',64555:'city skull blood',64374:'school phone rose',61324:'stage guitar night',64600:'street flower blood',62580:'war katana ice',65644:'space cards violet',58934:'castle book gold',61338:'ruins swords teal',65032:'palace moon rose',63885:'city mask night',62188:'dungeon bat blood',62483:'street katana ice',63706:'castle sword gold',64665:'ruins flower ice',61282:'street ball sky',63970:'city pen dusk',63851:'stage mic rose',60549:'city crystal acid',60555:'street ramen dusk',60411:'city car sky',65803:'shop car rose',64746:'space ufo teal',65423:'space ball violet',64744:'room ball sky',65814:'room cat gold',65692:'street eye blood',61135:'city foot dusk',65527:'city dragon teal',56732:'castle katana night',63822:'castle swords teal',59928:'mountain coins gold',63035:'stage heart violet',62949:'mountain potion red',60230:'space robot ice',63632:'city cards night',65601:'war cat gold',63139:'shop swords night',64541:'stage star sky'};
+const KD={movie:['city film red','stage film night','sea film dusk'],series:['city tv night','ruins tv teal','mountain tv violet'],turkish:['castle swords gold','war helmet red','sea letter dusk'],arabic:['ruins lantern gold','sea lantern dusk','street coins night'],korean:['city letter rose','street heart night','school phone violet'],other:['mountain star teal','space star violet'],anime:['castle sword night','city star dusk','forest crystal teal','dungeon swords red','school star sky']};
+return a=>{const q=KD[a.kind]||KD.other,v=String(a.art||'').split(' '),own=v.length===3&&Object.hasOwn(S,v[0])&&Object.hasOwn(O,v[1])&&Object.hasOwn(P,v[2])?a.art:'',r=rng(a.id+'x'),[s,o,c]=(X[a.mal]||own||q[Math.floor(r()*q.length)]).split(' '),p=P[c],u='g'+ ++N;
+return`<svg viewBox="0 0 300 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${u}" x2="0" y2="1"><stop stop-color="${p[0]}"/><stop offset=".72" stop-color="${p[1]}"/></linearGradient><radialGradient id="${u}r"><stop stop-color="${p[5]}" stop-opacity=".75"/><stop offset="1" stop-color="${p[5]}" stop-opacity="0"/></radialGradient></defs>${rc(0,0,300,450,`url(#${u})`)}${S[s](p,r)}${ci(150,205,150,`url(#${u}r)`)}<g transform="translate(156 213)" opacity=".35"><g style="filter:brightness(0)">${O[o](p[3],p[3],p[3],p[3])}</g></g><g transform="translate(150 205)">${O[o](p[5],'#'+[1,3,5].map(i=>Math.round((parseInt(p[5].slice(i,i+2),16)+parseInt(p[2].slice(i,i+2),16))/2).toString(16).padStart(2,'0')).join(''),p[4],p[3])}</g></svg>`}})();
+</script><script type="application/json" id="d-months">[{"month": "2027-01", "updated": "2027-01-01", "items": [{"id": 63476, "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess", "ar": "الأمير الزعيم الأخير مهووس بالشريرة السمينة", "alt": "Odebu Akujo ni Tensei shitara", "date": "2027-01-01", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 13000, "genres": ["Fantasy", "Romance"], "type": "TV", "desc": "بنت تولد من جديد في جسم دوقة شريرة وأنانية، فتقرر تصلح نفسها. المشكلة إن الأمير اللي المفروض يكون الزعيم الأخير صار مهووس فيها."}, {"id": 65451, "name": "Atashin'chi Next 3rd Season", "ar": "أتاشينتشي نكست 3", "alt": "", "date": "2027-01-01", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 110, "genres": ["Comedy"], "type": "TV", "desc": "يوميات عائلة تاتشيبانا الغريبة: أم كسولة، وولد يبان بارد، ومواقف تشبه أي بيت."}, {"id": 65025, "name": "The Cat and the Dragon Season 2", "ar": "القط والتنين 2", "alt": "Neko to Ryuu 2nd Season", "date": "2027-01-02", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 9600, "genres": ["Fantasy"], "type": "TV", "desc": "الموسم الثاني عن تنين ربّته قطة من صغره، فصار يشوف نفسه قط ويحمي قطط الغابة."}, {"id": 61015, "name": "The Kept Man of the Princess Knight", "ar": "عالة الأميرة الفارسة", "alt": "Himekishi-sama no Himo", "date": "2027-01-03", "local": true, "where": "Crunchyroll", "dub": false, "eps": 13, "score": null, "members": 30000, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "ماثيو يحتقره الكل ويشوفونه جبان، وينضم لفريق الأميرة الفارسة أروين داخل الدنجن. محد يدري إنه يخفي قوة مخيفة."}, {"id": 63424, "name": "The Eternal Fool's Words of Wisdom", "ar": "حِكم الأحمق الخالد", "alt": "Yuukyuu no Gusha Asley no, Kenja no Susume", "date": "2027-01-03", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 5900, "genres": ["Fantasy"], "type": "TV", "desc": "أسلي ساحر فاشل صار خالد وعمره 5000 سنة. يلف العالم مع رفيقته بوتشي لين يوصل لأكاديمية السحر."}, {"id": 63419, "name": "Welcome to Demon School! Iruma-kun: IruMafia Edition", "ar": "إيروما كن: نسخة المافيا", "alt": "Mairimashita! Iruma-kun: If Episode of Mafia", "date": "2027-01-04", "local": true, "where": "Crunchyroll", "dub": false, "eps": 12, "score": null, "members": 26000, "genres": ["Fantasy"], "type": "TV", "desc": "قصة بديلة لإيروما: ولد فقير وبشوش يقسم خبزته مع غريب مجروح، ويطلع الغريب زعيم مافيا."}, {"id": 63763, "name": "Magical Buffs: The Support Caster Is Stronger Than He Realized!", "ar": "سحر التقوية: الداعم أقوى مما يظن", "alt": "Zatsuyou Fuyo Jutsushi", "date": "2027-01-04", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 14000, "genres": ["Action", "Fantasy"], "type": "TV", "desc": "ويم ساحر دعم طرده فريقه، وفجأة تجيه فرصة يجرب مع فريق من النخبة. وقتها يبدأ يكتشف قد إيش هو قوي."}, {"id": 64467, "name": "The Fledgling Demon Lord's Starter Shop", "ar": "متجر ملك الشياطين المبتدئ", "alt": "Sudachi no Maoujou", "date": "2027-01-04", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": 7.06, "members": 14000, "genres": ["Action", "Adventure", "Comedy", "Fantasy"], "type": "TV", "desc": "بعد ما انهزم ملك الشياطين محد صار يشتري جرعات، ومحل شاب في قرية صغيرة على وشك يقفل. لين تدخل عليه بنت غامضة."}, {"id": 63998, "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World", "ar": "يوميات حكيم أربعيني في عالم آخر", "alt": "Around 40 Kenja no Isekai Seikatsu Nikki", "date": "2027-01-04", "local": true, "where": "Crunchyroll", "dub": false, "eps": 13, "score": null, "members": 8200, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "لاعب عمره أربعين يولد من جديد بشخصيته في اللعبة، الحكيم الأعظم زيلوس. كل اللي يبغاه حياة هادية."}, {"id": 65053, "name": "Shin Oishinbo", "ar": "أويشينبو الجديد", "alt": "", "date": "2027-01-04", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 1400, "genres": ["Drama", "Gourmet"], "type": "TV", "desc": "نسخة جديدة من أنمي الطبخ الكلاسيكي أويشينبو، عن صحفي ذوقه في الأكل ما يغلط."}, {"id": 65223, "name": "Haru to Gen: 70-sai, Hajimete no Kosodate", "ar": "هارو وغِن: أب في السبعين", "alt": "", "date": "2027-01-04", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 200, "genres": ["Slice of Life"], "type": "TV", "desc": "غِن عمره 70 سنة وبعيد عن أهله. بعد وفاة بنته يلقى نفسه يربي حفيدته هارو اللي عمرها 3 سنين."}, {"id": 64524, "name": "Marriagetoxin Season 2", "ar": "سم الزواج 2", "alt": "Marriagetoxin 2nd Season", "date": "2027-01-05", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 40000, "genres": ["Action", "Comedy"], "type": "TV", "desc": "الموسم الثاني عن غيرو، وريث عائلة قتلة بالسموم. لازم يلقى عروس، ويساعده نصّاب زواج محترف."}, {"id": 61304, "name": "Medaka Kuroiwa Is Impervious to My Charms Season 2", "ar": "ميداكا كورويوا لا يتأثر بسحري 2", "alt": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai", "date": "2027-01-05", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 28000, "genres": ["Comedy", "Romance"], "type": "TV", "desc": "الموسم الثاني عن مونا، أشهر بنت في المدرسة، تحاول توقّع ميداكا في حبها وهو ولا كأنه شايفها."}, {"id": 62605, "name": "Tales of Matsurika: The Girl Who Never Forgets", "ar": "حكايات ماتسوريكا: البنت التي لا تنسى", "alt": "Matsurika Kanriden", "date": "2027-01-05", "local": true, "where": "Crunchyroll", "dub": false, "eps": 13, "score": null, "members": 11000, "genres": ["Drama", "Fantasy", "Romance"], "type": "TV", "desc": "ماتسوريكا وصيفة في القصر ذاكرتها ما تنسى شيء. ينتبه لها الإمبراطور ويأمرها تدخل الاختبارات الرسمية."}, {"id": 65078, "name": "Monster Strike: Mera×Death", "ar": "مونستر سترايك: ميرا × ديث", "alt": "", "date": "2027-01-05", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 5700, "genres": ["Fantasy"], "type": "TV", "desc": "ميرا يقابل بنت غامضة اسمها ثيرتين في مدينة فوقها «شمس زجاجية» معلقة، وتبدأ أحداث غريبة."}, {"id": 65852, "name": "Naui Gwiyeoun Goesugun", "ar": "وحشي اللطيف", "alt": "", "date": "2027-01-05", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 274, "genres": ["Fantasy", "Romance"], "type": "TV", "desc": ""}, {"id": 62311, "name": "Kekkaishi no Ichirinka", "ar": "عروس سيد الحواجز", "alt": "", "date": "2027-01-06", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 20000, "genres": ["Romance", "Supernatural"], "type": "TV", "desc": "هانا عندها قوة كبيرة وتخفيها. يجبرها زعيم عشيرة مغرور على عقد زواج، وبعدين هو اللي يطيح في حبها."}, {"id": 65066, "name": "Sekiro: No Defeat", "ar": "سيكيرو: بلا هزيمة", "alt": "", "date": "2027-01-06", "local": false, "where": "Crunchyroll", "dub": true, "eps": 8, "score": null, "members": 17000, "genres": ["Action"], "type": "TV", "desc": "مأخوذ من لعبة سيكيرو. في يابان الحروب، الشينوبي سيكيرو يحمي وريث مخطوف، وغينيتشيرو يلجأ لقوى محرمة."}, {"id": 64950, "name": "SSS-Class Revival Hunter", "ar": "صياد الإحياء من الرتبة SSS", "alt": "Shishite Ikiru SSS-kyuu Hunter", "date": "2027-01-06", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 14000, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "غونغ جا صياد ضعيف يحصل على قدرة نسخ المهارات والرجوع بالزمن لما يموت. أول خططه يصفّي إمبراطور اللهب في الماضي."}, {"id": 63730, "name": "Multi-Mind Mayhem", "ar": "ثلاثة عقول في جسد واحد", "alt": "Isekai Tensei Soudouki", "date": "2027-01-06", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 9100, "genres": ["Action", "Fantasy"], "type": "TV", "desc": "بارد نبيل صغير يحمل ثلاث أرواح في جسم واحد، ويستخدم خططه العسكرية وشطارته في التجارة عشان يوصل القمة."}, {"id": 64466, "name": "Nabe ni Tama wo Ukenagara", "ar": "صنارة بين الرصاص", "alt": "", "date": "2027-01-06", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 3000, "genres": ["Gourmet", "Slice of Life"], "type": "TV", "desc": "جونتارو مهووس بالصيد، يسافر لدول خطيرة عشان يجرب أكلها."}, {"id": 57821, "name": "Wanpaku! Touken Ranbu", "ar": "توكن رانبو المشاغبون", "alt": "", "date": "2027-01-06", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 641, "genres": ["Comedy"], "type": "TV", "desc": ""}, {"id": 63174, "name": "Are You a Jirai Girl, Chihara-san?", "ar": "هل أنتِ فتاة خطرة يا تشيهارا؟", "alt": "Jirai nan desu ka? Chihara-san", "date": "2027-01-07", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 33000, "genres": ["Comedy", "Romance"], "type": "TV", "desc": "طالب جديد يجلس جنب تشيهارا، البنت اللي الكل خايف منها، ويكتشف إنها ألطف بكثير من سمعتها."}, {"id": 60253, "name": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!", "ar": "مانشكين العالم الآخر: دنجن بنقطة صحة واحدة", "alt": "Isekai Munchkin", "date": "2027-01-07", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 24000, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "يوكيتو يموت وهو يحمي أخته، ويولد من جديد بنقطة صحة وحدة. لازم يلقاها وينقذها بالذكاء مو بالقوة."}, {"id": 62808, "name": "Isshiki-san Wants to Know Love", "ar": "إيشيكي تريد أن تعرف الحب", "alt": "Isshiki-san wa Koi wo Shiritai.", "date": "2027-01-07", "local": true, "where": "Crunchyroll", "dub": false, "eps": 12, "score": null, "members": 18000, "genres": ["Comedy", "Romance"], "type": "TV", "desc": "رينا شرطية ما عمرها حبت، وتضيع تركيزها قدام المحقق ميشي. فتتفق معه على مواعيد تجريبية عشان تفهم الحب."}, {"id": 61756, "name": "Gacha wo Mawashite Nakama wo Fuyasu", "ar": "أسحب الغاتشا وأجمع الرفاق", "alt": "", "date": "2027-01-07", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 9100, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "هيهاتشي مدمن ألعاب غاتشا، يلقى نفسه في عالم ثاني، وكل سحبة يسويها تطلع له شخصية حقيقية تقاتل معه."}, {"id": 63256, "name": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now", "ar": "خسرت رخصة المغامر لكن عندي ابنة رائعة", "alt": "Boukensha License wo Hakudatsu sareta Ossan dakedo", "date": "2027-01-07", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 8600, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "دوغلاس كان أسطورة في سحر التقوية، وصار رجال كبير ضعيف بعد ما طرده فريق البطل. بس عنده بنت تسوى الدنيا."}, {"id": 64608, "name": "Toratsugumi: Tsugumi Project", "ar": "مشروع تسوغومي", "alt": "", "date": "2027-01-07", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 7600, "genres": ["Action"], "type": "TV", "desc": "ليون سجين متهم ظلم، يرسلونه في مهمة شبه انتحارية لأرض ملوثة بالإشعاع، ويقابل فيها مخلوقات غريبة."}, {"id": 63038, "name": "Charisma", "ar": "كاريزما", "alt": "", "date": "2027-01-07", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 4500, "genres": ["Slice of Life"], "type": "TV", "desc": "شباب غريبي الأطوار عايشين في بيت واحد اسمه «بيت الكاريزما»، لين يسكن معهم واحد منضبط يوقف قدام فوضاهم."}, {"id": 65584, "name": "Mob-gao Reijou", "ar": "الشريرة ذات الوجه العادي", "alt": "Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni", "date": "2027-01-07", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 1300, "genres": ["Fantasy"], "type": "TV", "desc": "بنت تولد من جديد كشريرة لعبة رومانسية، بس وجهها عادي ما ينحفظ. وكل همها تبعد عن خطيب سام."}, {"id": 61035, "name": "The Guy She Was Interested In Wasn't a Guy at All", "ar": "الشاب الذي أعجبها لم يكن شابًا", "alt": "Kininatteru Hito ga Otoko ja Nakatta", "date": "2027-01-08", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 73000, "genres": ["Girls Love"], "type": "TV", "desc": "ميتسوكي تشتغل بالسر في محل أسطوانات خالها. زميلتها آيا معجبة بـ«الشاب» اللي في المحل وما تدري إنها هي."}, {"id": 62989, "name": "Now That We Draw", "ar": "والآن نرسم", "alt": "Kakunaru Ue wa", "date": "2027-01-08", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 37000, "genres": ["Comedy", "Romance", "Ecchi"], "type": "TV", "desc": "يوكي طالب انطوائي رسم بطلة مانجا مثالية. يسوي علاقة تمثيلية مع زميلته نينا عشان يتعلمون يرسمون الرومانسية."}, {"id": 63640, "name": "BLESS", "ar": "بليس", "alt": "", "date": "2027-01-08", "local": true, "where": "Crunchyroll", "dub": false, "eps": 12, "score": null, "members": 19000, "genres": ["Drama"], "type": "TV", "desc": "أوداغاوا ترك حلمه في المكياج، وسوميساكي عارضة خجولة. يتبادلون الأدوار ويدخلون مسابقة المهرجان مع بعض."}, {"id": 65437, "name": "Isekai Douraku ni Akitara", "ar": "لما مللت من متع العالم الآخر", "alt": "", "date": "2027-01-08", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 4500, "genres": ["Adventure", "Fantasy"], "type": "TV", "desc": "رجال في الثلاثينات ينحبس في عالم يشبه الألعاب، ويحصل على قوة هائلة، ويقرر يعيش على مزاجه."}, {"id": 64906, "name": "Aoharu Once More", "ar": "ربيع الشباب مرة أخرى", "alt": "", "date": "2027-01-08", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 3300, "genres": ["Boys Love"], "type": "TV", "desc": "هاياتو ما نسى حبه القديم أيام الثانوية. يقابل ريتسو بعد سنين في الشغل، ويقرر ما يضيّع الفرصة."}, {"id": 58934, "name": "Mashle: Magic and Muscles Season 3", "ar": "ماشل: السحر والعضلات 3", "alt": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": true, "eps": null, "score": null, "members": 109000, "genres": ["Action", "Comedy", "Fantasy"], "type": "TV", "desc": "ماش ما عنده ولا ذرة سحر في عالم كله سحرة، فيعتمد على عضلاته. الموسم الثالث يكمل اختبار الترقية الأخير."}, {"id": 63193, "name": "One-Punch Man Season 3 Part 2", "ar": "ون بنش مان 3: الجزء الثاني", "alt": "One Punch Man 3 Part 2", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": true, "eps": 13, "score": null, "members": 64000, "genres": ["Action", "Comedy"], "type": "TV", "desc": "يكمل الموسم الثالث عن سايتاما، البطل اللي ينهي أي خصم بضربة وحدة، والمواجهة بين جمعية الأبطال والوحوش."}, {"id": 62100, "name": "Hirayasumi", "ar": "هيراياسومي", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 25000, "genres": ["Slice of Life"], "type": "TV", "desc": "هيروتو يرث بيت من جارته العجوز، ويسكن معه بنت خاله اللي بتدرس فن. يوميات هادية ومريحة."}, {"id": 64439, "name": "Akane-banashi 2nd Season", "ar": "أكاني باناشي 2", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 20000, "genres": ["Drama"], "type": "TV", "desc": "الموسم الثاني عن أكاني، بنت تدخل فن الحكواتي الياباني «راكوغو» عشان ترد اعتبار أبوها."}, {"id": 63215, "name": "Historie", "ar": "هيستوريه", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 19000, "genres": ["Action", "Adventure"], "type": "TV", "desc": "قصة يومينيس، رجل الإسكندر الأكبر اللي ما يعرفه كثير، وكيف طلع من الصفر بذكائه وموهبته."}, {"id": 64555, "name": "Murciélago", "ar": "مورسييلاغو", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 15000, "genres": ["Action", "Girls Love"], "type": "TV", "desc": "كوروكو قاتلة محكومة بالإعدام، تعفو عنها الدولة بشرط تصير جلادة تلاحق السفاحين. عنيف جدًا."}, {"id": 64374, "name": "Dengeki Daisy", "ar": "دينغيكي ديزي", "alt": "", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 14000, "genres": ["Comedy", "Drama", "Romance"], "type": "TV", "desc": "تيرو فقدت أخوها، وما يواسيها إلا شخص مجهول اسمه «ديزي» يراسلها. وبنفس الوقت عليها دين لعامل نظافة فظ."}, {"id": 61324, "name": "BanG Dream! MyGO!!!!! // Ave Mujica", "ar": "بانغ دريم: ماي غو // أفي موجيكا", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 9200, "genres": ["Drama"], "type": "TV", "desc": "تكملة قصة فرقتي MyGO وAve Mujica، ومشاكل البنات بين الموسيقى والصداقة."}, {"id": 64600, "name": "Wound & Bandage", "ar": "جرح وضماد", "alt": "Kizuguchi to Houtai", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 8600, "genres": ["Comedy", "Romance"], "type": "TV", "desc": "نائب زعيم ياكوزا يصير مرافق لبنت الزعيم، وطلباتها الغريبة تحط الاثنين في مواقف محرجة."}, {"id": 63706, "name": "DAN-KATSU", "ar": "دان كاتسو", "alt": "Game Sekai Tensei \"Dankatsu\"", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 7700, "genres": ["Action", "Fantasy"], "type": "TV", "desc": "زيفيروس لاعب ولد من جديد كبطل لعبته المفضلة، وهدفه يوصل لأعلى رتبة: البطل الأسطوري."}, {"id": 62580, "name": "Shin Samurai-den Yaiba: Kaguya-hen", "ar": "يايبا أسطورة الساموراي: قوس كاغويا", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 6900, "genres": ["Action", "Adventure"], "type": "TV", "desc": "الموسم الثاني عن يايبا، الولد الساموراي المتهور وسيفه، وقوسه الجديد مع كاغويا."}, {"id": 60549, "name": "ARCANADEA", "ar": "أركاناديا", "alt": "", "date": "2027-01-09", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 4900, "genres": [], "type": "TV", "desc": "بعد انفجار في شركة إيدن، يتغير الطقس وتنقطع الاتصالات، ويبدأ ناس يكتسبون قوى غريبة."}, {"id": 65644, "name": "Cardfight!! Vanguard: Veil Lift", "ar": "كارد فايت فانغارد: رفع الستار", "alt": "", "date": "2027-01-09", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 580, "genres": ["Action"], "type": "TV", "desc": "أنمي جديد من سلسلة ألعاب البطاقات فانغارد."}, {"id": 61338, "name": "Shangri-La Frontier Season 3", "ar": "شانغريلا فرونتير 3", "alt": "Shangri-La Frontier: Kusoge Hunter", "date": "2027-01-10", "local": true, "where": "Crunchyroll", "dub": true, "eps": null, "score": null, "members": 96000, "genres": ["Action", "Adventure", "Fantasy"], "type": "TV", "desc": "سونراكو متعود على أسوأ الألعاب، والحين يكمل مغامرته في أقوى لعبة واقع افتراضي وأسرار وحوشها النادرة."}, {"id": 63822, "name": "I Got a Cheat Skill in Another World Season 2", "ar": "حصلت على مهارة خارقة في عالم آخر 2", "alt": "Isekai de Cheat Skill wo Te ni Shita Ore wa", "date": "2027-01-10", "local": true, "where": "Crunchyroll", "dub": false, "eps": 12, "score": null, "members": 43000, "genres": ["Action", "Fantasy"], "type": "TV", "desc": "يويا كان يتنمرون عليه، لين لقى باب لعالم ثاني ورجع أقوى وأوسم. الموسم الثاني فيه مواجهة قديسة السيف."}, {"id": 65032, "name": "Though I Am an Inept Villainess Part 2", "ar": "أنا الشريرة قليلة الحيلة: الجزء الثاني", "alt": "Futsutsuka na Akujo dewa Gozaimasu ga", "date": "2027-01-10", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 38000, "genres": ["Fantasy", "Romance"], "type": "TV", "desc": "بنتين في القصر تتبادل أجسامهم بالسحر: المحبوبة المريضة والمكروهة القوية. الجزء الثاني يكمل الحكاية."}, {"id": 63885, "name": "The Fable 2nd Season", "ar": "ذا فيبل 2", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 17000, "genres": ["Comedy", "Suspense"], "type": "TV", "desc": "أقوى قاتل مأجور في اليابان لازم يعيش سنة كاملة كشخص عادي وما يقتل أحد. الموسم الثاني."}, {"id": 62188, "name": "Mercedes and the Waning Moon", "ar": "ميرسيدس والقمر الناقص", "alt": "Kaketa Tsuki no Mercedes", "date": "2027-01-10", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 11000, "genres": ["Adventure", "Fantasy"], "type": "TV", "desc": "ميرسيدس طفلة مصاصة دماء تدخل الدنجن عشان تصرف على أهلها، وتدور طريقة تكمّل فيها «قمرها» الناقص."}, {"id": 62483, "name": "Inherit the Winds", "ar": "ورثة الريح", "alt": "Kaze wo Tsugumono", "date": "2027-01-10", "local": true, "where": "Crunchyroll", "dub": false, "eps": 13, "score": null, "members": 11000, "genres": ["Drama"], "type": "TV", "desc": "جينسكي فاقد الذاكرة وينضم لمحاربي كيوتو سنة 1863. ولما ترجع له ذكرياته يتغير كل شيء حوله."}, {"id": 64665, "name": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita", "ar": "أنا القديسة الحقيقية وطردوني", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 7500, "genres": ["Comedy", "Fantasy", "Romance"], "type": "TV", "desc": "إليان هي القديسة الحقيقية، بس طردوها على إنها مزيفة. تعيش هي بسلام، ومملكتها القديمة تنهار."}, {"id": 61282, "name": "Ore to Yuu-nii!", "ar": "أنا ويو الكبير", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 6300, "genres": ["Boys Love"], "type": "TV", "desc": "تسوباكي طفل في الابتدائي متعلق بجاره الأكبر الطيب يو، ويبغى يكبر بسرعة."}, {"id": 63970, "name": "Pen to Wappa to Jijitsukon", "ar": "قلم وأصفاد وزواج", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 6300, "genres": ["Comedy", "Mystery"], "type": "TV", "desc": "المحقق إيجي يحقق في جريمة، والشاهدة طالبة ما تتكلم وتعطيه الأدلة على شكل رسومات."}, {"id": 63851, "name": "Love Live! Hasunosora Jogakuin School Idol Club", "ar": "لوف لايف: نادي آيدول هاسونوسورا", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": 7, "score": null, "members": 5700, "genres": ["Slice of Life"], "type": "TV", "desc": "أنمي نادي الآيدول في مدرسة هاسونوسورا، من سلسلة Love Live."}, {"id": 60555, "name": "Ramen Akaneko: Sono Ni", "ar": "رامن أكانيكو 2", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 3500, "genres": ["Comedy"], "type": "TV", "desc": "مطعم رامن كل اللي يشتغل فيه قطط، وبنت وحدة توظفت عندهم. الموسم الثاني."}, {"id": 60411, "name": "Pui Pui Molcar (Zoku-hen)", "ar": "بوي بوي مولكار: التكملة", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 536, "genres": ["Comedy"], "type": "Movie", "desc": "مغامرات جديدة للسيارات اللي على شكل خنازير غينيا، بالإيقاف الحركي."}, {"id": 65803, "name": "Pui Pui Molcar: Special Cake wa Doko?", "ar": "بوي بوي مولكار: وين الكيكة الخاصة؟", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": 1, "score": null, "members": 405, "genres": ["Comedy"], "type": "Special", "desc": "حلقة خاصة بمناسبة مرور خمس سنين على مولكار."}, {"id": 64746, "name": "Komadori Mofmof Parade", "ar": "موكب كومادوري موفموف", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 400, "genres": ["Comedy"], "type": "TV", "desc": "مخلوقات منفوشة من كوكب غامض تحاول تغزو الأرض أحيانًا. للصغار وبالإيقاف الحركي."}, {"id": 65423, "name": "Peropero★Sparkles", "ar": "بيروبيرو سباركلز", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 222, "genres": ["Fantasy"], "type": "TV", "desc": "ثلاث مخلوقات مشاغبة انطردوا من كوكبهم ويستكشفون الأرض."}, {"id": 64744, "name": "Josemaru", "ar": "جوسيمارو", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 210, "genres": ["Slice of Life"], "type": "TV", "desc": "حلقات قصيرة عن كلب صغير على شكل دمية."}, {"id": 65814, "name": "Momomo! Ninimo", "ar": "مومومو نينيمو", "alt": "", "date": "2027-01-10", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 22, "genres": ["Comedy"], "type": "TV", "desc": "ني ني قط برتقالي أخرق يكره الخيار. كوميدي للصغار."}, {"id": 65692, "name": "Yami Shibai 18", "ar": "يامي شيباي 18: مسرح الظلام", "alt": "", "date": "2027-01-11", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 878, "genres": ["Horror", "Supernatural"], "type": "TV", "desc": "الموسم 18 من قصص الرعب اليابانية القصيرة."}, {"id": 61135, "name": "Giant Ojousama", "ar": "الآنسة العملاقة", "alt": "", "date": "2027-01-12", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 12000, "genres": ["Action", "Comedy", "Ecchi"], "type": "TV", "desc": "أوريكو بنت أغنياء تشرب مشروب طاقة وتصير عملاقة، فتدافع عن مدينتها من الغزاة."}, {"id": 65527, "name": "Fei Ren Zai 3rd Season Part 3", "ar": "فاي رن زاي 3: الجزء الثالث", "alt": "", "date": "2027-01-12", "local": false, "where": "", "dub": false, "eps": 12, "score": null, "members": 136, "genres": ["Comedy", "Supernatural"], "type": "TV", "desc": "تكملة يوميات كائنات أسطورية عايشة بين الناس في مدينة حديثة."}, {"id": 56732, "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2", "ar": "أعظم قاتل يولد من جديد كنبيل في عالم آخر 2", "alt": "Sekai Saikou no Ansatsusha", "date": "2027-01-13", "local": true, "where": "Crunchyroll", "dub": false, "eps": 12, "score": null, "members": 112000, "genres": ["Action", "Drama", "Fantasy"], "type": "TV", "desc": "أعظم قاتل مأجور يولد من جديد في عائلة نبلاء، ومهمته يقتل البطل قبل ما يدمر العالم. الموسم الثاني."}, {"id": 59928, "name": "Spice and Wolf: Merchant Meets the Wise Wolf Season 2", "ar": "الذئبة والتوابل 2", "alt": "Ookami to Koushinryou 2nd Season", "date": "2027-01-13", "local": true, "where": "Crunchyroll", "dub": false, "eps": null, "score": null, "members": 60000, "genres": ["Adventure", "Drama", "Romance"], "type": "TV", "desc": "لورنس تاجر متجول، وهولو إلهة ذئب ذكية، يكملون طريقهم لبلدها بين الصفقات والمشاعر."}, {"id": 63035, "name": "Everyday Host Season 2", "ar": "يوميات المضيف 2", "alt": "", "date": "2027-01-14", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 1500, "genres": ["Comedy"], "type": "TV", "desc": "كوميديا قصيرة عن يوميات مضيفين في نادي ليلي."}, {"id": 62949, "name": "Liangyao", "ar": "ليانغ ياو: الدواء الجيد", "alt": "", "date": "2027-01-14", "local": false, "where": "", "dub": false, "eps": 12, "score": null, "members": 435, "genres": ["Action", "Adventure", "Comedy"], "type": "TV", "desc": "في عالم الأدوية فيه ممنوعة، سيّاف وصيدلي فاقد الذاكرة يلاحقون وحش ويكشفون سر خطير."}, {"id": 60230, "name": "Mobile Suit Gundam SEED Freedom Zero", "ar": "غاندام سيد فريدوم زيرو", "alt": "Kidou Senshi Gundam SEED Freedom Zero", "date": "2027-01-15", "local": false, "where": "", "dub": false, "eps": 1, "score": null, "members": 4300, "genres": ["Drama", "Sci-Fi"], "type": "Movie", "desc": "مشروع جديد يحكي أحداث قبل فيلم Gundam SEED Freedom."}, {"id": 63632, "name": "Lord of Mysteries Season 2", "ar": "سيد الألغاز 2", "alt": "Guimi Zhi Zhu: Wu Mian Ren Pian", "date": "2027-01-16", "local": false, "where": "Crunchyroll", "dub": true, "eps": 14, "score": null, "members": 25000, "genres": ["Action", "Fantasy", "Mystery"], "type": "TV", "desc": "بعد ما رجع للحياة، كلاين يشتغل محقق باسم شيرلوك، ويستفز منظمة جواسيس وأعداء أقوى منه."}, {"id": 63139, "name": "Sakamoto Days Season 2", "ar": "ساكاموتو دايز 2", "alt": "Sakamoto Days 2nd Season", "date": "2027-01-18", "local": true, "where": "Netflix", "dub": false, "eps": null, "score": null, "members": 80000, "genres": ["Action", "Comedy"], "type": "TV", "desc": "ساكاموتو أسطورة القتلة، ترك الشغل وتزوج وفتح بقالة. في الموسم الثاني يتسلل لأكاديمية القتلة."}, {"id": 65601, "name": "Neko Neko Sangokushi", "ar": "قطط الممالك الثلاث", "alt": "", "date": "2027-01-18", "local": false, "where": "", "dub": false, "eps": null, "score": null, "members": 96, "genres": ["Comedy"], "type": "TV", "desc": ""}, {"id": 64541, "name": "Aikatsu Stars!: Hoshiboshi no Progress", "ar": "أيكاتسو ستارز: تقدّم النجوم", "alt": "", "date": "2027-01-22", "local": false, "where": "", "dub": false, "eps": 1, "score": null, "members": 685, "genres": ["Music"], "type": "Movie", "desc": "فيلم خاص بمناسبة عشر سنين على أنمي الآيدول Aikatsu Stars."}]}]</script><script type="application/json" id="d-seeds">[{"id": "f1", "kind": "movie", "ar": "بين النجوم", "name": "Interstellar", "year": "2014", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg", "desc": "الأرض تموت والأكل يخلص. طيار سابق يترك عياله ويسافر عبر ثقب في الفضاء يدور كوكب ثاني للبشر، والوقت هناك يمشي غير عن وقتنا."}, {"id": "f2", "kind": "movie", "ar": "البداية", "name": "Inception", "year": "2010", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg", "desc": "حرامي يسرق الأسرار من أحلام الناس. هالمرة المطلوب منه العكس: يزرع فكرة في عقل رجل أعمال، داخل حلم جوا حلم."}, {"id": "f3", "kind": "movie", "ar": "فارس الظلام", "name": "The Dark Knight", "year": "2008", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg", "desc": "باتمان يواجه الجوكر، مجرم ما يبغى فلوس ولا سلطة، كل اللي يبغاه يشوف المدينة تحترق."}, {"id": "f4", "kind": "movie", "ar": "العراب", "name": "The Godfather", "year": "1972", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg", "desc": "زعيم أقوى عائلة مافيا في نيويورك ينصاب، فيدخل ولده الصغير اللي كان بعيد عن الشغل، وتتغير حياته للأبد."}, {"id": "f5", "kind": "movie", "ar": "المصارع", "name": "Gladiator", "year": "2000", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png", "desc": "قائد روماني يخونه ولد الإمبراطور ويقتل أهله، ويصير عبد. يرجع لروما كمصارع وهدفه الانتقام."}, {"id": "f6", "kind": "movie", "ar": "الخلاص من شاوشانك", "name": "The Shawshank Redemption", "year": "1994", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg", "desc": "موظف بنك ينسجن ظلم في قضية قتل. صداقة وصبر سنين داخل سجن قاسي، وأمل ما ينطفي."}, {"id": "f7", "kind": "movie", "ar": "أوبنهايمر", "name": "Oppenheimer", "year": "2023", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg", "desc": "قصة العالم اللي قاد صنع القنبلة النووية، وكيف لاحقه اللي سواه بعد ما خلصت الحرب."}, {"id": "f8", "kind": "movie", "ar": "الطفيلي", "name": "Parasite", "year": "2019", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png", "desc": "عائلة فقيرة تتسلل وحدة وحدة للشغل عند عائلة غنية بالكذب، لين يطلع سر تحت البيت يقلب كل شيء."}, {"id": "f9", "kind": "movie", "ar": "الجوكر", "name": "Joker", "year": "2019", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg", "desc": "آرثر مهرج وحيد ومنبوذ، والمدينة تضغط عليه يوم بعد يوم لين ينفجر ويصير رمز للفوضى."}, {"id": "f10", "kind": "movie", "ar": "جون ويك", "name": "John Wick", "year": "2014", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg", "desc": "قاتل معتزل يقتلون كلبه، آخر ذكرى من زوجته. يرجع للشغل وما يرحم أحد."}, {"id": "f11", "kind": "movie", "ar": "سبايدرمان: لا عودة للوطن", "name": "Spider-Man: No Way Home", "year": "2021", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg", "desc": "هوية سبايدرمان تنكشف، ويطلب تعويذة تنسّي الناس. التعويذة تخرب وتفتح الباب لأعداء من عوالم ثانية."}, {"id": "f12", "kind": "movie", "ar": "كثيب: الجزء الثاني", "name": "Dune: Part Two", "year": "2024", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg", "desc": "بول أتريديس ينضم لأهل الصحراء عشان ينتقم لعائلته، وكل ما كبر اسمه كبر خوفه من المستقبل اللي يشوفه."}, {"id": "z169", "kind": "series", "ar": "بريكنج باد", "name": "Breaking Bad", "year": "2008", "eps": 62, "run": false, "mz": 169, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg", "desc": "مدرس كيمياء يكتشف إنه مريض، فيدخل عالم المخدرات عشان يأمّن أهله. ومع الوقت يصير أخطر من اللي كان خايف منهم."}, {"id": "zgot", "kind": "series", "ar": "صراع العروش", "name": "Game of Thrones", "year": "2011", "eps": 73, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg", "desc": "عوائل قوية تتقاتل على عرش واحد بالخيانة والحروب، وخطر أكبر منهم كلهم جاي من الشمال."}, {"id": "zdark", "kind": "series", "ar": "دارك", "name": "Dark", "year": "2017", "eps": 26, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/504/1262352.jpg", "desc": "طفل يختفي في بلدة ألمانية صغيرة، ويطلع إن السر مرتبط بالسفر عبر الزمن وأربع عوائل متشابكة."}, {"id": "z269", "kind": "series", "ar": "بيكي بلايندرز", "name": "Peaky Blinders", "year": "2013", "eps": 36, "run": true, "mz": 269, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/48/122213.jpg", "desc": "عصابة عائلة شيلبي في برمنغهام بعد الحرب العالمية الأولى، وزعيمهم تومي طموحه ما له سقف."}, {"id": "zpb", "kind": "series", "ar": "الهروب الكبير", "name": "Prison Break", "year": "2005", "eps": 88, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/104/261034.jpg", "desc": "مهندس يدخل السجن بإرادته عشان يهرّب أخوه المحكوم بالإعدام ظلم، والمخطط موشوم على جسمه."}, {"id": "z27436", "kind": "series", "ar": "البروفيسور", "name": "La Casa de Papel", "year": "2017", "eps": 41, "run": false, "mz": 27436, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/376/940830.jpg", "desc": "البروفيسور يجمع ثمانية مجرمين لأكبر سرقة في تاريخ إسبانيا: يدخلون دار طباعة العملة ويطبعون فلوسهم بأنفسهم."}, {"id": "zst", "kind": "series", "ar": "أشياء غريبة", "name": "Stranger Things", "year": "2016", "eps": 42, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg", "desc": "ولد يختفي، ويطلع لأصحابه بنت عندها قوى خارقة، وورا كل هذا عالم مقلوب مخيف تحت بلدتهم."}, {"id": "zch", "kind": "series", "ar": "تشيرنوبل", "name": "Chernobyl", "year": "2019", "eps": 5, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/193/482599.jpg", "desc": "خمس حلقات عن أسوأ كارثة نووية، والناس اللي ضحّوا عشان يوقفونها، والكذب اللي زادها."}, {"id": "z46562", "kind": "series", "ar": "ذا لاست أوف أس", "name": "The Last of Us", "year": "2023", "eps": 16, "run": true, "mz": 46562, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409008.jpg", "desc": "بعد وباء دمّر العالم، مهرّب قاسي يوصّل بنت عندها مناعة عبر أمريكا، ويتعلق فيها مثل بنته."}, {"id": "z44778", "kind": "series", "ar": "بيت التنين", "name": "House of the Dragon", "year": "2022", "eps": 26, "run": true, "mz": 44778, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568449.jpg", "desc": "قبل صراع العروش بسنين طويلة، عائلة التنانين تنقسم على نفسها في حرب على العرش."}, {"id": "zvk", "kind": "series", "ar": "الفايكنج", "name": "Vikings", "year": "2013", "eps": 89, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/286/715906.jpg", "desc": "راغنار مزارع يتحدى زعيمه ويبحر للغرب، ويصير أشهر ملك للفايكنج."}, {"id": "z618", "kind": "series", "ar": "اتصل بسول", "name": "Better Call Saul", "year": "2015", "eps": 63, "run": false, "mz": 618, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253515.jpg", "desc": "قبل بريكنج باد: محامي شاطر وحظه سيئ، يتحول خطوة خطوة لمحامي المجرمين سول غودمان."}, {"id": "z335", "kind": "series", "ar": "شيرلوك", "name": "Sherlock", "year": "2010", "eps": 12, "run": false, "mz": 335, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/171/428042.jpg", "desc": "شيرلوك هولمز في لندن اليوم، يحل القضايا بعقله مع صاحبه واتسون، وعدوه موريارتي يلعب معه."}, {"id": "zsg", "kind": "korean", "ar": "لعبة الحبار", "name": "Squid Game", "year": "2021", "eps": 22, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/576/1440521.jpg", "desc": "مئات غارقين في الديون يدخلون ألعاب أطفال على جائزة ضخمة، واللي يخسر يموت."}, {"id": "zer", "kind": "turkish", "ar": "قيامة أرطغرل", "name": "Diriliş Ertuğrul", "year": "2014", "eps": 150, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/404/1010852.jpg", "desc": "أرطغرل يقود قبيلته الكايي وسط أعداء من كل جهة، ويمهّد لقيام الدولة العثمانية."}, {"id": "z44935", "kind": "turkish", "ar": "المؤسس عثمان", "name": "Kuruluş Osman", "year": "2019", "eps": 194, "run": false, "mz": 44935, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/480/1200243.jpg", "desc": "عثمان بن أرطغرل يجمع القبائل ويواجه البيزنطيين والمغول عشان يأسس دولة تعيش قرون."}, {"id": "z87558", "kind": "turkish", "ar": "المؤسس أورهان", "name": "Kuruluş Orhan", "year": "2025", "eps": 26, "run": false, "mz": 87558, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/597/1492946.jpg", "desc": "يكمل بعد عثمان: ولده أورهان يشيل الراية ويكبّر الدولة اللي أسسها أبوه."}, {"id": "z74784", "kind": "turkish", "ar": "محمد: سلطان الفتوحات", "name": "Mehmed: Fetihler Sultanı", "year": "2024", "eps": 100, "run": true, "mz": 74784, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/505/1263576.jpg", "desc": "قصة السلطان محمد الفاتح من بداية حكمه وصراعات القصر لين فتح القسطنطينية وما بعدها."}, {"id": "zse", "kind": "turkish", "ar": "نهضة السلاجقة العظمى", "name": "Uyanış: Büyük Selçuklu", "year": "2020", "eps": 34, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/404/1010853.jpg", "desc": "السلطان ملك شاه وولده سنجر في مواجهة الباطنية والمؤامرات داخل دولة السلاجقة."}, {"id": "zcu", "kind": "turkish", "ar": "الحفرة", "name": "Çukur", "year": "2017", "eps": 131, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/297/744398.jpg", "desc": "عائلة كوشوفالي تحكم حي الحفرة في إسطنبول. ولدهم ياماش اللي هرب من هالحياة يضطر يرجع يقودها."}, {"id": "zez", "kind": "turkish", "ar": "إيزل", "name": "Ezel", "year": "2009", "eps": 71, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/30/75370.jpg", "desc": "خانوه أقرب أصحابه وحبيبته ورموه في السجن. يرجع بعد سنين بوجه واسم جديد عشان ينتقم منهم واحد واحد."}, {"id": "zic", "kind": "turkish", "ar": "في الداخل", "name": "İçerde", "year": "2016", "eps": 39, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/72/181792.jpg", "desc": "أخوين تفرقوا وهم صغار: واحد شرطي مزروع في العصابة، والثاني رجل العصابة داخل الشرطة، وما يدرون عن بعض."}, {"id": "zkv", "kind": "turkish", "ar": "وادي الذئاب", "name": "Kurtlar Vadisi", "year": "2003", "eps": 97, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/62/155837.jpg", "desc": "عميل يغيّر وجهه ويصير مراد علمدار، ويتغلغل في المافيا التركية لين يوصل لراسها."}, {"id": "z53847", "kind": "turkish", "ar": "المنظمة", "name": "Teşkilat", "year": "2021", "eps": 200, "run": true, "mz": 53847, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/643/1607624.jpg", "desc": "فريق سري من المخابرات التركية، أعلنوا موتهم قدام الناس عشان ينفذون أخطر المهام."}, {"id": "zya", "kind": "turkish", "ar": "القضاء", "name": "Yargı", "year": "2021", "eps": 95, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/355/889613.jpg", "desc": "مدعي عام ومحامية يشتغلون على جريمة قتل تمس عائلتين، وكل دليل يفتح سر أكبر."}, {"id": "zks", "kind": "turkish", "ar": "حب أعمى", "name": "Kara Sevda", "year": "2015", "eps": 74, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/76/191358.jpg", "desc": "كمال ولد بسيط يحب نيهان بنت العائلة الغنية، وتتزوج غيره غصب. يرجع بعد سنين وهو ناجح عشان يفهم ليه."}, {"id": "zam", "kind": "turkish", "ar": "العشق الممنوع", "name": "Aşk-ı Memnu", "year": "2008", "eps": 79, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/65/163091.jpg", "desc": "بيهتر تتزوج رجال أكبر منها وغني، وتطيح في علاقة مع بهلول قريبه، وكل اللي حولهم يدفعون الثمن."}, {"id": "zmy", "kind": "turkish", "ar": "حريم السلطان", "name": "Muhteşem Yüzyıl", "year": "2011", "eps": 139, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/23/58121.jpg", "desc": "السلطان سليمان القانوني وهُرّم، الجارية اللي صارت أقوى امرأة في القصر وسط مؤامرات الحريم."}, {"id": "z64593", "kind": "turkish", "ar": "شراب التوت", "name": "Kızılcık Şerbeti", "year": "2022", "eps": 156, "run": true, "mz": 64593, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/596/1490153.jpg", "desc": "زواج يجمع عائلتين عكس بعض: وحدة محافظة والثانية متحررة، والمشاكل ما توقف."}, {"id": "zyc", "kind": "turkish", "ar": "طائر الرفراف", "name": "Yalı Çapkını", "year": "2022", "eps": 101, "run": false, "mz": null, "poster": "https://static.tvmaze.com/uploads/images/original_untouched/562/1405288.jpg", "desc": "فريد ولد مدلل يزوّجه جده غصب من سيران، ويبدأ بينهم عناد وحب داخل قصر كله قوانين."}, {"id": "t1", "kind": "turkishmovie", "ar": "معجزة في الزنزانة 7", "name": "7. Koğuştaki Mucize", "year": "2019", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/7._Ko%C4%9Fu%C5%9Ftaki_Mucize.jpg", "desc": "أب عقله عقل طفل ينسجن ظلم ويفصلونه عن بنته، والمساجين يحاولون يجمعونهم. جهّز المناديل."}, {"id": "t2", "kind": "turkishmovie", "ar": "آيلا: ابنة الحرب", "name": "Ayla: The Daughter of War", "year": "2017", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/8/89/Ayla_The_Daughter_of_War.jpg", "desc": "جندي تركي في حرب كوريا يلقى طفلة يتيمة ويربيها كبنته، ولما تخلص الحرب يجبرونه يتركها. من قصة حقيقية."}, {"id": "t3", "kind": "turkishmovie", "ar": "أبي وابني", "name": "Babam ve Oğlum", "year": "2005", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/Posterbaba.jpg", "desc": "صحفي مريض يرجع لقرية أبوه اللي مقاطعه من سنين، عشان يأمّن مستقبل ولده الصغير."}, {"id": "t4", "kind": "turkishmovie", "ar": "فتح 1453", "name": "Fetih 1453", "year": "2012", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/2/22/Conquest1453.jpg", "desc": "السلطان محمد الفاتح وحصار القسطنطينية، من التخطيط والمدافع العملاقة لين دخول المدينة."}, {"id": "t5", "kind": "turkishmovie", "ar": "الجبل 2", "name": "Dağ II", "year": "2016", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Mountain_2_poster.jpg", "desc": "فريق قوات خاصة تركية ينقذ صحفية مخطوفة، ويلقى نفسه يدافع عن قرية كاملة محاصرة."}, {"id": "t6", "kind": "turkishmovie", "ar": "حيوات من ورق", "name": "Kağıttan Hayatlar", "year": "2021", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Paper_Lives.jpg", "desc": "محمد يجمع الورق من شوارع إسطنبول وهو مريض، ويلقى ولد صغير ويقرر يرجعه لأمه. النهاية تصدم."}, {"id": "t7", "kind": "turkishmovie", "ar": "رجل وحيد", "name": "Issız Adam", "year": "2008", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/4/41/Poster_DesolateMan.jpg", "desc": "طباخ ناجح متعود على حياة بلا ارتباط يقابل بنت تغيّره، بس خوفه من الحب أقوى منه."}, {"id": "t8", "kind": "turkishmovie", "ar": "أعمال منظمة", "name": "Organize İşler", "year": "2005", "eps": null, "run": false, "mz": null, "poster": "https://upload.wikimedia.org/wikipedia/en/2/2d/MagicCarpetRide.jpg", "desc": "كوميديا عن عصابة حرامية سيارات خفيفي دم، وممثل فاشل ينقذونه ويضمونه لهم."}]</script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);return true}catch{return v===undefined?null:false}},js=k=>{try{return JSON.parse(ls(k)||'null')}catch{return null}};
+const G={Action:'أكشن',Adventure:'مغامرات',Fantasy:'فانتازيا',Comedy:'كوميدي',Romance:'رومانسي',Drama:'دراما','Slice of Life':'شريحة من الحياة',Supernatural:'خوارق',Mystery:'غموض',Suspense:'تشويق',Thriller:'تشويق',Psychological:'نفسي',Sports:'رياضة',Mecha:'آليين',Horror:'رعب',Gourmet:'طبخ','Sci-Fi':'خيال علمي',Music:'موسيقى',Ecchi:'إيتشي'};
+const K={anime:'أنمي',movie:'فيلم أجنبي',series:'مسلسل أجنبي',korean:'مسلسل كوري',turkish:'مسلسل تركي',turkishmovie:'فيلم تركي',arabic:'مسلسل عربي',youtube:'مقطع يوتيوب',other:'غير ذلك'};
+const SEC={home:'الرئيسية',days:'جدول الحلقات',anime:'الأنمي',foreign:'الأجنبي',turkish:'التركي',youtube:'يوتيوب',mine:'قائمتي'};
+const S={watching:'أتابعه الحين',plan:'أبى أتابع',done:'تابعته',no:'ما تابعته',paused:'موقفه',dropped:'ما عجبني'};
+const M=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],D=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const I={y:'<svg viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></svg>',n:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',w:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'};
+const pad=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),today=()=>iso(new Date()),plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const day=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},diff=s=>Math.round((day(s)-day(today()))/864e5),nice=s=>day(s).getDate()+' '+M[day(s).getMonth()];
+const clock=t=>new Date(t).toLocaleTimeString('ar-SA-u-nu-latn',{hour:'numeric',minute:'2-digit'}),when=n=>n<0?'نزل':n===0?'ينزل اليوم':n===1?'ينزل بكرة':n===2?'بعد يومين':n<11?`بعد ${n} أيام`:`بعد ${n} يوم`;
+const ok=u=>/^https:\/\/[^\s"'\\<>]+$/.test(u||'')?u:'',css=u=>u.replace(/[()]/g,c=>'%'+c.charCodeAt(0).toString(16));
+const seeds=JSON.parse($('d-seeds').textContent);let months=[],live=js('mt-live')||{},sched=js('mt-sched')||[],tr=js('mt-tr')||{},E=js('mt-list');
+if(!E){E={};const a=js('mt-srv')||{},b=js('mt-pend')||{};for(const k of new Set([...Object.keys(a),...Object.keys(b)]))E[k]={...a[k],...b[k]}}
+let view='home',dayN=0,kind='all',stat='all',sort='date',mon=null,known=false,open=null,edit=null,hits=[],picked=null,undo=null,tt,drawn=today(),busy=false,last=+ls('mt-at')||0;
+const keepList=()=>{if(!ls('mt-list',JSON.stringify(E)))toast('المتصفح امتلأ وما قدرنا نحفظ. خذ نسخة واحذف الصور المرفوعة.');later()};
+const loadMonths=j=>{const m=new Map(months.map(x=>[x.month,x]));for(const x of j||[])if(!m.has(x.month)||m.get(x.month).auto||x.updated>=m.get(x.month).updated)m.set(x.month,x);months=[...m.values()].sort((a,b)=>a.month<b.month?-1:1);if(!months.some(x=>x.month===mon))mon=(months.find(x=>x.month===today().slice(0,7))||months.at(-1))?.month};
+loadMonths(JSON.parse($('d-months').textContent));loadMonths(js('mt-months'));
+const isVid=a=>a.kind==='youtube',isFilm=a=>a.kind==='movie'||a.kind==='turkishmovie'||a.type==='Movie';
+const sect=a=>a.mal||a.kind==='anime'?'anime':a.kind==='turkish'||a.kind==='turkishmovie'?'turkish':a.kind==='youtube'?'youtube':a.kind==='arabic'?'mine':'foreign';
+function norm(a){const e=E[a.id]||{},v=live[a.id]||{};const eps=e.eps||a.eps||v.eps||null;return{...a,e,eps,run:a.run||v.run,genres:a.genres||v.genres||[],poster:ok(a.poster)||ok(v.poster),score:a.score||v.score||null,ov:a.ov||v.ov||'',next:v.at>Date.now()?{at:v.at,ep:v.ep,t:v.lab||'الحلقة '+v.ep}:null}}
+let cache=null;
+function all(){if(cache)return cache;const m=new Map(),put=a=>{if(!m.has(a.id))m.set(a.id,norm(a))};
+ for(const x of months)for(const a of x.items)put({...a,id:'m'+a.id,mal:a.id,month:x.month,kind:'anime'});for(const a of seeds)put(a);
+ for(const[id,e]of Object.entries(E)){if(e.deleted)continue;const c=e.custom||e.info;if(!c)continue;if(e.custom){m.delete(id);const old='en'in e.custom;put({...c,id,mine:true,...(old?{ar:c.en?c.name:'',name:c.en||c.name}:{})})}else put({...c,id})}
+ for(const s of sched)put(s.a);return cache=[...m.values()]}
+const get=id=>all().find(a=>a.id===id);
+const total=a=>isFilm(a)||isVid(a)?null:a.eps?{n:a.eps,t:a.run?a.eps+' لين الحين':String(a.eps),sure:!a.run}:a.kind==='anime'?{n:12,t:'12 تقريبًا',sure:false}:null;
+const out=a=>a.next?.ep?a.next.ep-1:null;
+const pic=a=>/^data:image\/jpeg;base64,[\w+\/=]+$/.test(a.e.img||'')?a.e.img:a.poster;
+const poster=(a,t='')=>`<span class="p">${window.ART&&!isVid(a)?(pic(a)?'':ART(a)):''}${pic(a)?`<img src="${esc(pic(a))}" alt="" loading="lazy" onerror="this.remove()">`:''}${t}<b dir="auto">${esc(a.ar||a.name)}${a.ar&&a.name&&a.ar!==a.name?`<i dir="ltr">${esc(a.name)}</i>`:a.by?`<i>${esc(a.by)}</i>`:''}</b></span>`;
+const tag=a=>{if(a.next){const d=iso(new Date(a.next.at)),n=diff(d);return`<span class="tag ${n===0?'g':''}">${n===0?a.next.t+' اليوم':a.next.t+' '+when(n).replace('ينزل ','')}</span>`}if(a.date&&diff(a.date)>=-3)return`<span class="tag ${diff(a.date)===0?'g':''}">${when(diff(a.date))}</span>`;return`<span class="tag">${K[a.kind]||''}</span>`};
+const tri=a=>{const s=a.e.status,b=(k,c,t,on)=>`<button class="${c}" data-do="${k}" data-id="${esc(a.id)}" aria-pressed="${on}">${I[c]}${t}</button>`;return`<div class="tri">${b('done','y','تابعته',s==='done')}${b('no','n','ما تابعته',s==='no'||s==='dropped')}${b('plan','w','أبى أتابع',['plan','watching','paused'].includes(s))}</div>`};
+const prog=a=>{const s=a.e.status;if(!['plan','watching','paused'].includes(s)||isFilm(a)||isVid(a))return'';const t=total(a),n=a.e.ep||0;return`<div class="prog"><button data-plus="1" data-id="${esc(a.id)}" aria-label="زد حلقة">+</button><span><b>${n?'وصلت الحلقة '+n:'ما بديت فيه'}</b>${t?'من '+t.t:''}</span><button data-plus="-1" data-id="${esc(a.id)}" aria-label="نقص حلقة">−</button></div>${t?`<div class="meter"><i style="width:${Math.min(100,n/t.n*100)}%"></i></div>`:''}`};
+const line=a=>{const t=total(a);return[a.score?'★ '+(+a.score).toFixed(1):'',a.year||'',t?t.t+' حلقة':'',a.where].filter(Boolean).join(' · ')};
+const card=a=>`<div class="card"><button class="o" data-open="${esc(a.id)}">${poster(a,tag(a))}</button>${tri(a)}${prog(a)}${line(a)?`<p>${esc(line(a))}</p>`:''}${a.e.why?`<p>السبب: ${esc(a.e.why)}</p>`:''}${a.desc?`<p class="d">${esc(a.desc)}</p>`:''}</div>`;
+const grid=(L,w='')=>`<div class="grid ${w}">${L.map(card).join('')}</div>`;
+const row=(t,L,o={})=>L.length?`<section><div class="h"><h3>${t}</h3>${o.n?`<small>${o.n}</small>`:''}${o.to?`<button data-view="${o.to}">شوف الكل</button>`:''}</div><div class="row ${o.w||''}">${L.map(card).join('')}</div></section>`:'';
+const recent=(a,b)=>(b.e.at||0)-(a.e.at||0),pop=(a,b)=>(b.members||0)-(a.members||0);
+const slots=n=>{const d=plus(n);return sched.filter(s=>iso(new Date(s.at))===d).map(s=>({...s,a:get(s.a.id)||norm(s.a)})).sort((a,b)=>a.at-b.at)};
+function home(){const L=all(),w=L.filter(a=>a.e.status==='watching').sort(recent),pl=L.filter(a=>a.e.status==='plan').sort(recent),un=L.filter(a=>!a.e.status);
+ const up=un.filter(a=>a.month&&a.date&&diff(a.date)>=0),h=w[0]||pl[0]||[...up].sort(pop)[0]||un[0];
+ if(h){const e=h.e,i=pic(h);$('hero').innerHTML=`${i?`<div class="back" style="background-image:url('${css(i)}')"></div>`:''}<div class="in">${poster(h,tag(h))}<div><span class="kick">${w[0]?'كمّل مشاهدتك':pl[0]?'في قائمتك':'الأكثر انتظارًا'}</span><h2>${esc(h.ar||h.name)}</h2>${h.ar?`<span class="en" dir="ltr" style="text-align:right">${esc(h.name)}</span>`:''}<p>${esc(h.desc||'')}</p><div class="acts">${(w[0]||pl[0])&&!isFilm(h)&&!isVid(h)?`<button class="pri" data-plus="1" data-id="${esc(h.id)}">شفت الحلقة ${(e.ep||0)+1}</button>`:`<button class="pri" data-do="${e.status?'done':'plan'}" data-id="${esc(h.id)}">${e.status?'تابعته':'أبى أتابع'}</button>`}<button data-open="${esc(h.id)}">التفاصيل</button></div></div></div>`}
+ $('hero').hidden=!h;const td=slots(0),seen=new Set();
+ return row('تتابعه الحين',w.slice(1))+row('ينزل اليوم',td.filter(s=>!seen.has(s.a.id)&&seen.add(s.a.id)).map(s=>s.a),{to:'days',n:D[new Date().getDay()]+' '+nice(today())})+row('أبى أتابع',pl.filter(a=>a!==h),{to:'mine'})+row('أنميات جاية',up.filter(a=>a!==h&&a.members>=10000).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:pop(a,b)).slice(0,14),{to:'anime'})+row('أفلام ومسلسلات أجنبية',un.filter(a=>sect(a)==='foreign').slice(0,14),{to:'foreign'})+row('أفلام ومسلسلات تركية',un.filter(a=>sect(a)==='turkish').slice(0,14),{to:'turkish'})+row('مقاطع يوتيوب',L.filter(a=>isVid(a)&&a.e.status!=='done').sort(recent),{to:'youtube',w:'wide'})}
+function days(){const L=slots(dayN);return`<div class="bar"><h2>جدول الحلقات</h2></div><div class="days">${[0,1,2,3,4,5,6].map(i=>{const d=day(plus(i));return`<button data-day="${i}" aria-pressed="${i===dayN}">${i===0?'اليوم':i===1?'بكرة':D[d.getDay()]}<b>${d.getDate()}</b>${M[d.getMonth()]}</button>`}).join('')}</div><section>${L.length?L.map(s=>{const a=s.a;return`<div class="ep ${s.at<Date.now()?'past':''}"><time>${clock(s.at)}<small>${s.at<Date.now()?'نزلت':K[a.kind]}</small></time><button class="o" data-open="${esc(a.id)}" aria-label="${esc(a.ar||a.name)}">${poster(a)}</button><div class="t"><b dir="auto" style="text-align:right">${esc(a.ar||a.name)}</b>${a.ar?`<span dir="ltr">${esc(a.name)}</span>`:''}<span>${s.lab||'الحلقة '+s.ep}${a.e.ep?' · وصلت '+a.e.ep:''}</span></div>${tri(a)}</div>`}).join(''):`<p class="empty">${busy?'نجيب الجدول…':'ما فيه حلقات معروفة لهذا اليوم، أو ما قدرنا نوصل للنت. اضغط «حدّث الآن» آخر الصفحة.'}</p>`}</section>`}
+const stats=L=>{const n=k=>L.filter(a=>k==='all'||(k==='new'?!a.e.status:a.e.status===k)).length;return`<div class="chips">${[['all','الكل'],['new','ما حددته'],...Object.entries(S)].filter(([k])=>k===stat||n(k)).map(([k,t])=>`<button data-stat="${k}" aria-pressed="${k===stat}">${t} (${n(k)})</button>`).join('')}</div>`},hit=a=>stat==='all'||(stat==='new'?!a.e.status:a.e.status===stat);
+function section(v){let L=all().filter(a=>v==='mine'?a.e.status||a.mine:sect(a)===v);const t={anime:'الأنمي',foreign:'أفلام ومسلسلات أجنبية',turkish:'أفلام ومسلسلات تركية',youtube:'مقاطع يوتيوب',mine:'قائمتي'}[v];
+ const addb=v==='youtube'?'<div class="yt"><input id="y-url" dir="ltr" placeholder="https://youtu.be/…" aria-label="رابط المقطع"><button class="pri" data-yt>أضف المقطع</button></div>':'';let pickers='';
+ if(v==='foreign'||v==='turkish'){L=L.filter(a=>kind==='all'||isFilm(a)===(kind==='film'));pickers=`<div class="chips">${[['all','أفلام ومسلسلات'],['film','أفلام'],['show','مسلسلات']].map(([k,x])=>`<button data-kind="${k}" aria-pressed="${k===kind}">${x}</button>`).join('')}</div>`}
+ if(v==='anime'){const list=mon!=='mine';pickers=`<select id="mon" aria-label="الشهر">${months.map(x=>{const[a,b]=x.month.split('-').map(Number);return`<option value="${x.month}" ${x.month===mon?'selected':''}>${M[b-1]} ${a}</option>`}).join('')}<option value="mine" ${list?'':'selected'}>أنمياتي</option></select><select id="sort" aria-label="الترتيب">${[['date','يوم بيوم'],['members','الأشهر'],['score','الأعلى تقييمًا']].map(([k,x])=>`<option value="${k}" ${k===sort?'selected':''}>${x}</option>`).join('')}</select>`;L=L.filter(a=>list?a.month===mon:a.e.status)}
+ const head=`<div class="bar"><h2>${t}</h2>${addb}${pickers}${stats(L)}</div>`;L=L.filter(hit);
+ if(!L.length)return head+`<p class="empty">${v==='youtube'?'الصق رابط أي مقطع فوق، وبينضاف بصورته وعنوانه.':'ما فيه شيء هنا للحين. اضغط «أضف عمل» أو غيّر الفلتر.'}</p>`;
+ if(v==='anime'&&sort==='date'&&mon!=='mine'){const by={};for(const a of L)(by[a.date]??=[]).push(a);return head+Object.keys(by).sort((a,b)=>(diff(a)<0)-(diff(b)<0)||(a<b?-1:1)).map(d=>`<section><div class="h"><h3>${D[day(d).getDay()]} ${nice(d)}</h3><small>${when(diff(d))}</small></div>${grid(by[d].sort(pop))}</section>`).join('')}
+ if(v==='anime')L.sort((a,b)=>(b[sort]||0)-(a[sort]||0)||pop(a,b));else if(v==='mine'||v==='youtube')L.sort(recent);else L.sort((a,b)=>!!b.mine-!!a.mine);
+ if(v==='mine'){const g=L.filter(a=>!isVid(a)),y=L.filter(isVid);return head+`<section>${grid(g)}</section>`+(y.length?`<section><div class="h"><h3>مقاطع يوتيوب</h3></div>${grid(y,'wide')}</section>`:'')}
+ return head+`<section>${grid(L,v==='youtube'?'wide':'')}</section>`}
+function draw(){cache=null;drawn=today();const q=$('q').value.trim().toLowerCase();$('nav').innerHTML=Object.entries(SEC).map(([k,t])=>`<button data-view="${k}" ${k===view&&!q?'aria-current="page"':''}>${t}</button>`).join('');
+ const keep=[...document.querySelectorAll('.row')].map(r=>r.scrollLeft),url=$('y-url')?.value;let h;
+ if(q){const L=all().filter(a=>`${a.ar||''} ${a.name} ${a.alt||''} ${a.desc||''}`.toLowerCase().includes(q));h=`<div class="bar"><h2>نتائج «${esc(q)}»</h2><button class="pri" data-web>دوّر عليه في النت وأضفه</button></div><section>${L.length?grid(L.slice(0,60)):'<p class="empty">ما هو عندك للحين.</p>'}</section>`}
+ else h=view==='home'?home():view==='days'?days():section(view);
+ if(q||view!=='home')$('hero').hidden=true;$('main').innerHTML=h;document.querySelectorAll('.row').forEach((r,i)=>r.scrollLeft=keep[i]||0);if(url&&$('y-url'))$('y-url').value=url;
+ $('fresh').textContent=busy?'نحدّث المواعيد والبوسترات…':last?`آخر تحديث: ${D[new Date(last).getDay()]} ${nice(iso(new Date(last)))} الساعة ${clock(last)}. يتحدث لحاله كل ساعة وكل يوم جديد.`:''}
+const info=a=>{const o={};for(const k of['name','ar','alt','mal','mz','kind','type','year','eps','run','poster','genres','score','desc','ov','by','link'])if(a[k])o[k]=a[k];return o};
+function save(id,p,msg){const a=get(id),was={};for(const k in p)was[k]=E[id]?.[k]??null;const e={...E[id],...p,at:Date.now()};if(a&&!e.custom&&!e.info)e.info=info(a);for(const k in e)if(e[k]===null)delete e[k];E[id]=e;keepList();draw();if(msg){undo=[id,was];toast(msg,true)}}
+function toast(t,u){const o=$('toast');$('tmsg').textContent=t;$('undo').hidden=!u;o.hidden=false;try{o.hidePopover()}catch{}try{o.showPopover()}catch{}clearTimeout(tt);tt=setTimeout(hide,6000)}
+const hide=()=>{try{$('toast').hidePopover()}catch{}$('toast').hidden=true};
+function status(id,s){const a=get(id),e=a.e,on=s==='plan'&&['watching','paused'].includes(e.status)&&open!==id?false:true,p={status:e.status===s||!on?null:s};
+ if(p.status==='watching'||p.status==='done')p.start=e.start||today();if(p.status==='done'){p.end=today();if(a.eps&&!a.run&&!isFilm(a))p.ep=a.eps}if(p.status==='paused'||p.status==='dropped')p.stop=today();
+ save(id,p,p.status?S[s]+': '+(a.ar||a.name):'رجع بدون حالة');if(open===id)detail(id)}
+function setEp(id,n){const a=get(id),t=total(a);n=Math.max(0,Math.min(t?.sure?t.n:5000,Math.round(n)||0));const fin=t?.sure&&n===t.n,p={ep:n,last:today(),status:fin?'done':n?'watching':'plan'};if(n)p.start=a.e.start||today();if(fin)p.end=today();save(id,p,fin?'مبروك، خلصته كله':n?'وصلت الحلقة '+n:'رجعت لأول حلقة');if(open===id)detail(id)}
+function detail(id){const a=get(id);if(!a)return;const e=a.e,y=$('dlg').open&&open===id?$('dlg').scrollTop:0,sc=document.querySelector('.eps')?.scrollTop;open=id;const t=total(a),o=out(a),i=pic(a),v=isVid(a),cnt=t?Math.min(600,Math.max(t.n,e.ep||0)):0;
+ const fld=(k,x,ty='date')=>`<label>${x}<input id="d-${k}" data-f="${k}" type="${ty}" value="${esc(e[k]||'')}"></label>`,lk=ok(a.link);
+ $('dlg').innerHTML=`<div class="det ${v?'v':''}">${i?`<div class="back"><i style="background-image:url('${css(i)}')"></i></div>`:''}<div class="side">${poster(a)}${v?'':`<button data-pick>غيّر البوستر</button><p class="hint">أو انسخ صورة والصقها هنا بـ Ctrl+V.</p>`}</div><div><h2 dir="auto" style="text-align:right">${esc(a.ar||a.name)}</h2>${a.ar&&a.name?`<span class="en" dir="ltr">${esc(a.name)}</span>`:''}
+ <div class="meta"><span>${K[a.kind]||''}</span>${a.score?`<strong>★ ${(+a.score).toFixed(1)} من 10</strong>`:''}${a.year?`<span>${esc(a.year)}</span>`:''}${a.genres.length?`<span>${a.genres.slice(0,4).map(g=>esc(G[g]||g)).join('، ')}</span>`:''}${t?`<span>${t.t} حلقة</span>`:''}${a.where?`<span>${esc(a.where)}</span>`:''}${a.dub?'<strong>له دبلجة عربية</strong>':''}${a.by?`<span>${esc(a.by)}</span>`:''}</div>
+ <h4>الملخص</h4><p class="sum" id="sum">${esc(a.desc||tr[id]||(a.ov?'نترجم الملخص…':'ما فيه ملخص لسا. تقدر تكتبه من «عدّل البيانات».'))}</p>${!a.desc&&a.ov?'<p class="hint">ترجمة آلية.</p>':''}
+ ${a.next?`<h4>الحلقة الجاية</h4><p class="sum">${a.next.t} يوم ${D[new Date(a.next.at).getDay()]} ${nice(iso(new Date(a.next.at)))} الساعة ${clock(a.next.at)}${o?`. النازل لين الحين ${o}`:''}.</p>`:a.date&&diff(a.date)>=0?`<h4>متى ينزل</h4><p class="sum">${D[day(a.date).getDay()]} ${nice(a.date)}، ${when(diff(a.date))}.</p>`:''}
+ <h4>حالته عندك</h4><div class="st">${Object.entries(S).map(([k,x])=>`<button data-do="${k}" data-id="${esc(id)}" aria-pressed="${e.status===k}">${x}</button>`).join('')}</div>
+ ${isFilm(a)?'':v?`<h4>وين وقفت؟</h4><div class="f"><label>الدقيقة<input id="d-min" data-f="min" type="number" min="0" max="1000" value="${e.min||''}"></label></div>`:`<h4>الحلقات: ${e.ep?'وصلت '+e.ep:'ما بديت'}${t?' من '+t.t:''}</h4><p class="hint">اضغط رقم آخر حلقة شفتها.${e.last?' آخر مشاهدة '+nice(e.last)+'.':''}</p>${cnt?`<div class="eps">${Array.from({length:cnt},(_,j)=>`<button data-set="${j+1}" class="${j<(e.ep||0)?'s':o!==null&&j>=o?'f':''}" aria-label="الحلقة ${j+1}">${j+1}</button>`).join('')}</div>`:''}<div class="f" style="margin-top:12px"><label>وصلت الحلقة<input id="d-ep" type="number" min="0" value="${e.ep||0}"></label><label>عدد الحلقات<input id="d-eps" data-f="eps" type="number" min="1" max="5000" value="${a.eps||''}" placeholder="ما انعلن"></label></div>`}
+ <h4>ملاحظاتك</h4><div class="f">${e.status&&e.status!=='plan'&&e.status!=='no'?fld('start','متى بديت'):''}${e.status==='done'?fld('end','متى خلصت'):''}${e.status==='paused'||e.status==='dropped'?fld('stop','متى وقفت')+`<label class="w">${e.status==='paused'?'ليه وقفته؟':'ليه ما عجبك؟'}<input id="d-why" data-f="why" maxlength="300" value="${esc(e.why||'')}"></label>`:''}<label>تقييمك<select id="d-rate" data-f="rate"><option value="">بدون</option>${[10,9,8,7,6,5,4,3,2,1].map(n=>`<option ${+e.rate===n?'selected':''}>${n}</option>`).join('')}</select></label><label class="w">ملاحظة<textarea id="d-note" data-f="note" rows="2" maxlength="1500">${esc(e.note||'')}</textarea></label></div>
+ <div class="end"><button class="pri" data-close>تم</button>${lk?`<a class="btn" href="${esc(lk)}${v&&e.min?(lk.includes('?')?'&':'?')+'t='+e.min*60:''}" target="_blank" rel="noopener">${v?'شغّل المقطع':'شاهده'}</a>`:''}<button data-edit>عدّل البيانات</button>${a.mine?'<button data-del>احذفه</button>':''}</div></div></div>`;
+ if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=y;if(sc&&y)document.querySelector('.eps')?.scrollTo(0,sc);
+ if(!a.desc&&a.ov&&!tr[id])arabic(a.ov).then(x=>{tr[id]=x;ls('mt-tr',JSON.stringify(tr));if(open===id)$('sum').textContent=x}).catch(()=>{if(open===id)$('sum').textContent='ما قدرنا نترجم الملخص الآن. جرّب بعد شوي.'})}
+// ---- web sources
+const J=(u,o)=>fetch(u,o).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}),wait=t=>new Promise(r=>setTimeout(r,t)),plain=h=>new DOMParser().parseFromString(h||'','text/html').body.textContent.replace(/\(Source:[^)]*\)|\[Written by[^\]]*\]/gi,'').replace(/\s+/g,' ').trim();
+const brief=s=>{s=plain(s);if(s.length<470)return s;s=s.slice(0,470);const i=s.lastIndexOf('. ');return i>120?s.slice(0,i+1):s+'…'};
+const arabic=async t=>{const j=await J('https://api.mymemory.translated.net/get?langpair=en|ar&q='+encodeURIComponent(brief(t))),x=j.responseData?.translatedText;if(+j.responseStatus!==200||!/[\u0600-\u06ff]/.test(x||''))throw 0;return x};
+const AL=(query,variables)=>J('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({query,variables})}).then(j=>j.data.Page);
+const F='idMal format status episodes averageScore popularity genres description title{romaji english} startDate{year month day} coverImage{extraLarge} nextAiringEpisode{episode airingAt}';
+const keep=m=>{if(m.idMal)live['m'+m.idMal]={poster:m.coverImage?.extraLarge,eps:m.episodes,score:m.averageScore?m.averageScore/10:null,genres:m.genres,ep:m.nextAiringEpisode?.episode,at:(m.nextAiringEpisode?.airingAt||0)*1000}};
+const fromAL=m=>({id:'m'+m.idMal,mal:m.idMal,kind:'anime',type:m.format==='MOVIE'?'Movie':'TV',name:m.title.english||m.title.romaji,alt:m.title.english?m.title.romaji:'',year:m.startDate?.year||'',eps:m.episodes,poster:m.coverImage?.extraLarge,genres:m.genres,score:m.averageScore?m.averageScore/10:null,members:m.popularity,ov:brief(m.description)});
+const lang=s=>({Turkish:'turkish',Arabic:'arabic',Korean:'korean'}[s.language]||(s.language==='Japanese'&&s.type==='Animation'?'anime':'series'));
+const sid=s=>(seeds.find(x=>x.mz===s.id||(x.id[0]==='z'&&x.poster===s.image?.original))||{}).id||'z'+s.id;
+const fromTV=s=>({id:sid(s),mz:s.id,kind:lang(s),name:s.name,year:(s.premiered||'').slice(0,4),poster:s.image?.original||s.image?.medium,run:s.status==='Running',ov:brief(s.summary),genres:s.genres,score:s.rating?.average});
+async function refresh(){if(busy)return;busy=true;draw();let good=0;const t0=new Date();t0.setHours(0,0,0,0);const a0=t0/1000|0;
+ const part=async f=>{try{await f();good++}catch{}};
+ await part(async()=>{const ids=[...new Set(all().map(a=>+a.mal).filter(Boolean))];for(let i=0;i<ids.length;i+=50)(await AL('query($i:[Int]){Page(perPage:50){media(idMal_in:$i,type:ANIME){'+F+'}}}',{i:ids.slice(i,i+50)})).media.forEach(keep)});draw();
+ const S2=[];await part(async()=>{for(let p=1;p<8;p++){const q=await AL('query($a:Int,$b:Int,$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage} airingSchedules(airingAt_greater:$a,airingAt_lesser:$b,sort:TIME){episode airingAt media{'+F+'}}}}',{a:a0-1,b:a0+7*86400,p});for(const s of q.airingSchedules){const m=s.media;if(!m?.idMal||m.genres.includes('Hentai'))continue;const id='m'+m.idMal;keep(m);if(m.popularity>=5000||E[id]?.status||get(id))S2.push({at:s.airingAt*1000,ep:s.episode,a:fromAL(m)})}if(!q.pageInfo.hasNextPage)break}});
+ await part(async()=>{for(const c of['TR','US'])for(let i=-1;i<7;i++){for(const s of await J(`https://api.tvmaze.com/schedule?country=${c}&date=${plus(i)}`)){const at=Date.parse(s.airstamp),w=s.show,id=sid(w);if(!at||at<t0||!w.image||!(E[id]?.status||(w.type==='Scripted'&&(c==='TR'||w.weight>=92))))continue;const a=fromTV(w),L=live[id];const lab=s.number?`موسم ${s.season} حلقة ${s.number}`:'حلقة خاصة';S2.push({at,ep:s.number||'',lab,a});if(at>Date.now()&&!(L?.at>Date.now()&&L.at<at))live[id]={...L,at,ep:null,lab,run:true}}await wait(450)}});
+ if(S2.length){sched=S2;ls('mt-sched',JSON.stringify(sched))}
+ await part(async()=>{for(const a of all().filter(a=>a.mz&&a.run&&['plan','watching','paused'].includes(a.e.status)).slice(0,25)){const s=await J(`https://api.tvmaze.com/shows/${+a.mz}?embed[]=nextepisode&embed[]=episodes`),n=s._embedded?.nextepisode,d=(s._embedded?.episodes||[]).filter(x=>Date.parse(x.airstamp)<=Date.now()).length;live[a.id]={...live[a.id],run:s.status==='Running',at:n?Date.parse(n.airstamp):0,ep:n?d+1:null,lab:n?.number?`موسم ${n.season} حلقة ${n.number}`:''};const c=E[a.id];if(c?.custom&&d)c.custom.eps=d;else if(c?.info&&d&&!seeds.some(x=>x.id===a.id))c.info.eps=d;await wait(450)}});
+ await part(async()=>{const n=new Date();for(const k of[0,1]){const d=new Date(n.getFullYear(),n.getMonth()+k,1),key=iso(d).slice(0,7),f=+key.replace('-','');if(months.some(m=>m.month===key&&!m.auto))continue;const items=[];for(let p=1;p<4;p++){const q=await AL('query($a:FuzzyDateInt,$b:FuzzyDateInt,$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage} media(type:ANIME,isAdult:false,startDate_greater:$a,startDate_lesser:$b,sort:POPULARITY_DESC){'+F+'}}}',{a:f*100,b:f*100+32,p});for(const m of q.media)if(m.idMal&&m.startDate.day&&!m.genres.includes('Hentai')){keep(m);const a=fromAL(m);items.push({...a,id:m.idMal,date:key+'-'+pad(m.startDate.day)})}if(!q.pageInfo.hasNextPage)break}
+  if(items.length){const had=mon;loadMonths([{month:key,updated:'',auto:true,items}]);if(k===0)mon=key;else mon=had}}});
+ busy=false;if(good){last=Date.now();ls('mt-at',last);ls('mt-live',JSON.stringify(live));keepList()}draw();if(!good)$('fresh').textContent='ما قدرنا نوصل للنت. نعرض آخر بيانات محفوظة.';if(open&&!$('dlg').contains(document.activeElement))detail(open)}
+// ---- adding
+const ytId=u=>/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})/.exec(u||'')?.[1];
+async function addVid(u){const v=ytId(u);if(!v){toast('هذا مو رابط يوتيوب صحيح.');return false}const id='y'+v;if(E[id]&&!E[id].deleted){toast('المقطع موجود عندك');detail(id);return true}let j={};try{j=await J('https://noembed.com/embed?url='+encodeURIComponent('https://www.youtube.com/watch?v='+v))}catch{}
+ E[id]={custom:{kind:'youtube',name:j.title||'مقطع يوتيوب',by:j.author_name||'',poster:`https://i.ytimg.com/vi/${v}/hqdefault.jpg`,link:'https://www.youtube.com/watch?v='+v},status:'plan',at:Date.now()};keepList();draw();toast('انضاف المقطع');return true}
+async function find(){const q=$('f-q').value.trim();if(!q)return;if(ytId(q)){if(await addVid(q)){$('form').close();view='youtube';stat='all';draw()}return}$('f-msg').textContent='ندوّر…';$('found').innerHTML='';const e=encodeURIComponent(q);
+ const R=await Promise.allSettled([AL('query($q:String){Page(perPage:8){media(search:$q,type:ANIME,isAdult:false){'+F+'}}}',{q}).then(p=>p.media.filter(m=>m.idMal).map(m=>(keep(m),fromAL(m)))),J('https://api.tvmaze.com/search/shows?q='+e).then(j=>j.slice(0,6).filter(x=>x.show.image).map(x=>fromTV(x.show))),
+  J('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&gsrsearch='+encodeURIComponent(q+' film')+'&prop=pageimages|description|extracts&exintro=1&explaintext=1&exlimit=8&piprop=thumbnail&pithumbsize=500&pilicense=any').then(j=>Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index).filter(p=>/\bfilm\b/i.test(p.description||'')&&p.thumbnail&&!/soundtrack|accolades|actor|actress/i.test(p.title+p.description)).slice(0,5).map(p=>({id:'w'+p.pageid,kind:/turkish/i.test(p.description+(p.extract||'').slice(0,200))?'turkishmovie':'movie',name:p.title.replace(/ \([^)]*film\)$/,''),year:/\b(19|20)\d\d\b/.exec(p.description+' '+(p.extract||''))?.[0]||'',poster:p.thumbnail.source,ov:brief(p.extract)})))]);
+ const L=R.map(x=>x.status==='fulfilled'?x.value.filter(h=>ok(h.poster)):[]);hits=[];for(let i=0;i<8;i++)for(const l of L)if(l[i]&&!hits.some(h=>h.id===l[i].id))hits.push(l[i]);
+ $('f-msg').textContent=hits.length?'اضغط على العمل وينضاف لقائمتك:':R.every(x=>x.status==='rejected')?'ما قدرنا نوصل للنت. جرّب مرة ثانية.':'ما لقينا شيء. جرّب الاسم بالإنجليزي، أو عبّي البيانات يدوي تحت.';
+ $('found').innerHTML=hits.map((h,i)=>`<button type="button" class="o" data-hit="${i}"><span class="p"><img src="${esc(h.poster)}" alt=""><span class="tag">${K[h.kind]}</span><b dir="auto">${esc(h.name)}<i>${esc(h.year)}</i></b></span></button>`).join('')}
+async function choose(h){$('form').close();const typed=$('f-q').value.trim(),a=get(h.id);if(!a||!a.e.status){const same=all().find(x=>x.name.toLowerCase()===h.name.toLowerCase()&&isFilm(x)===isFilm(h)&&sect(x)===sect(h)),id=same?.id||h.id;if(!same){E[id]={custom:{...info(h),ar:/[\u0600-\u06ff]/.test(typed)?typed:''},at:Date.now()};if(E[id].custom.mz)try{const s=await J(`https://api.tvmaze.com/shows/${+h.mz}?embed[]=episodes&embed[]=nextepisode`),n=s._embedded.nextepisode,d=s._embedded.episodes.filter(x=>Date.parse(x.airstamp)<=Date.now()).length;E[id].custom.eps=d||null;if(n)live[id]={...live[id],run:true,at:Date.parse(n.airstamp),ep:d+1,lab:n.number?`موسم ${n.season} حلقة ${n.number}`:''}}catch{}}cache=null;save(id,{status:'plan'});detail(id)}else detail(h.id)}
+function form(id,q){edit=id||null;const a=id?get(id):{kind:view==='turkish'?'turkish':view==='anime'?'anime':'movie'};$('fm').reset();hits=[];$('found').innerHTML='';$('f-msg').textContent='';$('ft').textContent=id?'عدّل البيانات':'أضف عمل';$('web').hidden=!!id;$('man').open=!!id;for(const k of['ar','name','kind','year','eps','desc','poster','link'])$('f-'+k).value=a[k]||'';$('form').showModal();if(!id)$('f-q').focus();if(q){$('f-q').value=q;find()}}
+$('f-kind').innerHTML=Object.entries(K).map(([k,t])=>`<option value="${k}">${t}</option>`).join('');
+$('fm').addEventListener('submit',ev=>{ev.preventDefault();const v=k=>$('f-'+k).value.trim();if(!v('ar')&&!v('name')){$('man').open=true;$('f-ar').focus();return}const id=edit||'u'+Date.now().toString(36),a=edit?get(edit):{},c={...info(a)};for(const k of['ar','kind','year','desc','poster','link'])c[k]=v(k);c.name=v('name')||v('ar');if(c.ar===c.name)c.ar='';c.eps=+v('eps')||null;
+ const e={...E[id],custom:c,at:Date.now()};if(!edit)e.status='plan';else if(a.month)Object.assign(c,{month:a.month,date:a.date,members:a.members});E[id]=e;keepList();$('form').close();draw();toast('انحفظ');detail(id)});
+async function setPic(id,b){try{const i=await createImageBitmap(b),k=Math.min(1,420/i.width),c=document.createElement('canvas');c.width=i.width*k|0;c.height=i.height*k|0;c.getContext('2d').drawImage(i,0,0,c.width,c.height);save(id,{img:c.toDataURL('image/jpeg',.86)});detail(id);toast('تغيّر البوستر')}catch{toast('ما قدرنا نقرأ الصورة. جرّب JPG أو PNG.')}}
+// ---- same list on every device: one private gist in the person's own GitHub, newest change of each title wins
+const SITE='https://osamasalah121278.github.io/mutabaati/',FILE='mutabaati-list.json';let sy=js('mt-sync'),syT,syBusy=false,syErr='',syAt=0;
+const GH=(p,o={},t=sy?.t)=>fetch('https://api.github.com'+p,{...o,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+t}}).then(async r=>{if(!r.ok)throw Error(r.status);return r.json()});
+function later(){if(!sy)return;clearTimeout(syT);syT=setTimeout(sync,2500)}
+async function sync(){if(!sy||syBusy)return;syBusy=true;try{const f=(await GH('/gists/'+sy.g)).files[FILE],txt=f?(f.truncated?await(await fetch(f.raw_url,{cache:'no-store'})).text():f.content):'{}',R=JSON.parse(txt||'{}').entries||{};let got=0,send=0;
+  for(const k of new Set([...Object.keys(E),...Object.keys(R)])){const a=E[k]?.at||0,b=R[k]?.at||0;if(!E[k]||b>a){E[k]=R[k];got++}else if(!R[k]||a>b)send++}
+  if(got){ls('mt-list',JSON.stringify(E));draw();if(open&&!$('dlg').contains(document.activeElement))detail(open)}
+  if(send)await GH('/gists/'+sy.g,{method:'PATCH',body:JSON.stringify({files:{[FILE]:{content:JSON.stringify({entries:E})}}})});syErr='';syAt=Date.now()}
+ catch(e){syErr=e.message==='401'?'المفتاح انتهى أو انحذف. اربط الجهاز من جديد.':e.message==='404'?'ما لقينا القائمة المحفوظة. افصل الجهاز واربطه من جديد.':'ما قدرنا نوصل للمزامنة. نحاول مرة ثانية لحالنا.'}syBusy=false;where()}
+function where(){$('where').textContent=!sy?'قائمتك محفوظة في هذا المتصفح بس. اضغط «الأجهزة» فوق عشان تطلع لك في الجوال والآيباد.':syErr||(syAt?'قائمتك متزامنة بين أجهزتك. آخر مزامنة '+clock(syAt)+'.':'نزامن قائمتك…');$('syn').textContent=sy?(syErr?'مزامنة متوقفة':'متزامن'):'الأجهزة'}
+async function link(t){const me=$('sy-msg');if(me)me.textContent='نربط…';try{const L=await GH('/gists?per_page=100',{},t),had=L.find(g=>g.files[FILE]),g=had||await GH('/gists',{method:'POST',body:JSON.stringify({description:'متابعاتي',public:false,files:{[FILE]:{content:JSON.stringify({entries:{}})}}})},t);sy={t,g:g.id};ls('mt-sync',JSON.stringify(sy));syErr='';await sync();return true}catch(e){if($('sy-msg'))$('sy-msg').textContent=/40[134]/.test(e.message)?'المفتاح مو صحيح أو ناقصه صلاحية gist. تأكد إنك نسخته كامل.':'ما قدرنا نوصل لـ GitHub. تأكد من النت.';return false}}
+function devices(){const u=(location.protocol==='https:'?location.origin+location.pathname:SITE);if(sy){const q=qrcode(0,'L');q.addData(u+'#link='+sy.t);q.make();$('sy-in').innerHTML=`<h2>ضيف جوالك أو الآيباد</h2><p>افتح كاميرا الجهاز على المربع، واضغط الرابط اللي يطلع. بيفتح موقعك وقائمتك نفسها.</p><div id="qr">${q.createSvgTag({cellSize:4,margin:0,scalable:true})}</div><p class="hint" style="margin-top:12px">لا ترسل المربع ولا صورته لأحد، لأنه يفتح قائمتك.</p><p class="hint">${esc(syErr)}</p><div class="end"><button class="pri" data-sy="x">تم</button><button data-sy="off">افصل هذا الجهاز</button></div>`}
+ else $('sy-in').innerHTML=`<h2>قائمتك على كل أجهزتك</h2><p>تسويها مرة وحدة من الكمبيوتر، وقائمتك تنحفظ في ملف خاص داخل حسابك في GitHub.</p><ol><li>افتح <a href="https://github.com/settings/tokens/new?description=mutabaati&scopes=gist" target="_blank" rel="noopener">صفحة المفتاح في GitHub</a>.</li><li>من Expiration اختر No expiration، ولا تغيّر الباقي، واضغط <b>Generate token</b> آخر الصفحة.</li><li>انسخ المفتاح والصقه هنا.</li></ol><label>المفتاح<input id="sy-t" type="password" autocomplete="off" dir="ltr" placeholder="ghp_…"></label><p class="hint" id="sy-msg" role="status">لا ترسل المفتاح لأي أحد، ولا في محادثة Claude.</p><div class="end"><button class="pri" data-sy="go">اربط</button><button data-sy="x">إغلاق</button></div>`;if(!$('sy').open)$('sy').showModal()}
+// ---- items Claude adds: a small script file beside this page
+function feed(){const s=document.createElement('script');s.src='from-claude.js?'+Date.now();s.onload=()=>{s.remove();const f=window.FROM_CLAUDE;if(!f)return;const fed=js('mt-fed')||{};let n=0;for(const x of f.items||[]){const k=x.id+'@'+(x.v||1);if(fed[k])continue;fed[k]=1;n++;const{id,v,status,ep,note,...c}=x,e=E[id]||{};E[id]={...e,...(Object.keys(c).length?{custom:{...e.custom,...c}}:{}),...(status?{status}:{}),...(ep?{ep}:{}),...(note?{note}:{}),at:Date.now()};if(!E[id].custom&&!E[id].info){cache=null;const a=get(id);if(a)E[id].info=info(a)}}if(f.months)loadMonths(f.months);ls('mt-fed',JSON.stringify(fed));if(n){keepList();draw();toast(n===1?'كلود أضاف لك عمل جديد':`كلود أضاف لك ${n} أعمال`)}else if(f.months)draw()};s.onerror=()=>s.remove();document.head.append(s)}
+document.addEventListener('click',ev=>{const t=ev.target;if(t===$('dlg')){$('dlg').close();return}const b=t.closest('button');if(!b)return;const d=b.dataset;
+ if(b.id==='syn')devices();else if(d.sy==='x')$('sy').close();else if(d.sy==='go'){const t=$('sy-t').value.trim();if(t)link(t).then(k=>k&&devices())}else if(d.sy==='off'){sy=null;ls('mt-sync','null');syErr='';where();$('sy').close();toast('انفصل الجهاز. قائمتك باقية فيه.')}
+ else if(d.view){view=d.view;stat='all';kind='all';$('q').value='';draw();scrollTo(0,0);history.replaceState(null,'','#'+view)}else if(d.open)detail(d.open);else if(d.do)status(d.id,d.do);else if(d.plus)setEp(d.id,(E[d.id]?.ep||0)+ +d.plus);else if(d.set)setEp(open,+d.set===E[open]?.ep?+d.set-1:+d.set);
+ else if(d.day){dayN=+d.day;draw()}else if(d.stat){stat=d.stat;draw()}else if(d.kind){kind=d.kind;draw()}else if(d.hit)choose(hits[d.hit]);
+ else if('yt'in d){const u=$('y-url').value;addVid(u).then(k=>{if(k&&$('y-url'))$('y-url').value=''})}else if('close'in d)$('dlg').close();else if('pick'in d)$('pick').click();else if('edit'in d)form(open);else if('del'in d){const i=open;$('dlg').close();save(i,{deleted:true},'انحذف')}
+ else if('web'in d)form(null,$('q').value.trim());else if(b.id==='add')form();else if(b.id==='f-go')find();else if(b.id==='f-x')$('form').close();else if(b.id==='now'){refresh();feed()}else if(b.id==='inp')$('load').click();
+ else if(b.id==='out'){const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify({entries:E})],{type:'application/json'}));l.download='my-list-'+today()+'.json';l.click()}
+ else if(b.id==='undo'&&undo){const[i,w]=undo;undo=null;hide();save(i,w);if(open===i&&$('dlg').open)detail(i)}});
+$('dlg').addEventListener('close',()=>{open=null});
+document.addEventListener('change',async ev=>{const t=ev.target;if(t.id==='d-ep')setEp(open,+t.value);else if(t.dataset.f&&open){const k=t.dataset.f;save(open,{[k]:(['eps','rate','min'].includes(k)?+t.value:t.value.trim())||null})}else if(t.id==='mon'){mon=t.value;draw()}else if(t.id==='sort'){sort=t.value;draw()}else if(t.id==='pick'&&t.files[0]&&open){setPic(open,t.files[0]);t.value=''}
+ else if(t.id==='load'&&t.files[0]){const f=t.files[0];t.value='';try{const j=JSON.parse(await f.text());if(Array.isArray(j)&&j.every(m=>/^\d{4}-\d\d$/.test(m.month)&&Array.isArray(m.items))){ls('mt-months',JSON.stringify(j));loadMonths(j);draw();toast('انضافت أنميات الشهر');refresh()}else if(j.entries){E={...E,...j.entries};keepList();draw();toast('رجعت قائمتك')}else throw 0}catch{toast('الملف هذا مو من الموقع.')}}});
+$('q').addEventListener('input',draw);document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='f-q'){e.preventDefault();find()}else if(e.key==='Enter'&&e.target.id==='y-url')document.querySelector('[data-yt]').click()});
+document.addEventListener('paste',ev=>{const f=[...(ev.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f&&open&&!$('form').open){ev.preventDefault();setPic(open,f)}});
+const h0=location.hash.slice(1),key=/^link=([\w]+)$/.exec(h0)?.[1];if(key)history.replaceState(null,'',location.pathname);if(SEC[h0])view=h0;draw();where();if(key)link(key).then(k=>toast(k?'تم، هذا الجهاز صار مربوط بقائمتك':'ما قدرنا نربط الجهاز. جرّب تصوّر المربع مرة ثانية.'));else sync();feed();refresh();
+setInterval(()=>{if(drawn!==today()){dayN=0;if(!$('dlg').open&&!$('form').open)draw();refresh()}else if(Date.now()-last>36e5)refresh()},6e4);setInterval(feed,3e5);setInterval(()=>{if(!document.hidden)sync()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden){sync();feed();if(Date.now()-last>36e5||drawn!==today())refresh()}});
+}
+</script></body></html>
