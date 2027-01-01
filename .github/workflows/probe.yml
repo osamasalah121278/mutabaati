@@ -1,0 +1,8 @@
+name: probe
+on: {push: {paths: [.github/workflows/probe.yml]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "anime/21" "top/anime?filter=bypopularity&page=3" "seasons/now?page=1" "seasons/2027/winter?page=1"; do echo "$u"; curl -s -m 40 -w ' HTTP %{http_code}\n' "https://api.jikan.moe/v4/$u" | tail -c 130; sleep 1; done
